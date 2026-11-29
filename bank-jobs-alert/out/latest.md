@@ -1,4 +1,4 @@
-# Bank Jobs Alert - Saturday, 28 November 2026
+# Bank Jobs Alert - Sunday, 29 November 2026
 
 No new bank job notices in the last 36 hours.
 
