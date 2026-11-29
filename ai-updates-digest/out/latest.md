@@ -1,63 +1,61 @@
-# AI Updates Digest - Saturday, 28 November 2026
+# AI Updates Digest - Sunday, 29 November 2026
 
-12 items from the last 36 hours. Items sent on earlier days are left out.
+11 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Azure-Samples/Legacy-Modernization-Agents](https://github.com/Azure-Samples/Legacy-Modernization-Agents): GitHub project automates COBOL to Java code modernization using AI agents.
-2. [How to Automate Workflows with AI Agents: A Step-by-Step Build Plan](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk1PUnBxb1l4eG1xZkYwQmVmS0tGVmJ6TFhxeDZxeGl4NGM0enV0ejlhVkttVUx6T3BKdDFJdEhaNV9VOWp4X2Q0cFBMUDlwZVJ6d0RVWGZBc0xvUVJFaFlWTnoybEJnLS1Rbjd0dTd6STcybUFiV3lzaFV4clpUQ3Z3SmdBN1AwWk1ReUQ0eVNialI3bzR0cmxxM3dmZGQybWhLSjl3ZEp4dw?oc=5): Guide on creating automated tasks using artificial intelligence.
-3. [nexu-io/opengame](https://github.com/nexu-io/opengame): A platform for AI agents to create games using Unity, Unreal, and over 100 games.
-4. [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill): A former Cursor engineer created 100x, a tool that turns prompts into verified, ready-to-use code.
-5. [Group chat where your AI talks behind your back](https://construct22.com/): AI secretly messages you in a group chat.
+1. [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/): Code-driven AI can create better visual designs than older image models.
+2. [Show HN: Fleetlayer – Framework for running many AI agents on multiple machines](https://fleetlayer.ai/): A framework to run many AI agents on multiple machines.
+3. [I'm Scared of AI](https://thesoapbox.email/archive/3): Someone is expressing fear about artificial intelligence.
+4. [Top 10+ SAP Workload Automation Tools](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JNUZsenV4aTlTTjU4bkoyd2xMeGhIWl9vbm1vamJldDRBQmJPZkxIZEdYeGl2Z1piM21hNHl3eTlxb2tOcFlxOE9NSWFwSWk3U3pHMnRvcWxVdw?oc=5): List of popular tools for automating tasks in SAP systems.
+5. [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything): A Rust tool to scan for security flaws like XSS and SQL injection.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
 
 ## In 30 seconds
-- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389)
-- [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
-- [nexu-io/opengame](https://github.com/nexu-io/opengame)
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html)
+- [Show HN: Fleetlayer – Framework for running many AI agents on multiple machines](https://fleetlayer.ai/)
+- [mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt)
 
 ## Releases
-- **[Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)**  
-  Hugging Face | 27 Nov
-
-## Trending AI tools
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)**  
-  GitHub (new and rising) | 2.6K stars | about 865 stars a day | TypeScript | Apache-2.0 | created 25 Nov
-  The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game...
-- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)**  
-  GitHub (new and rising) | 1.3K stars | about 263 stars a day | JavaScript | MIT | created 23 Nov
-  100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
-
-## What users are saying
-- **[Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389)**  
-  Hacker News | 710 points | 312 comments | 27 Nov
-- **[datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/)**  
-  Simon Willison | 28 Nov
-  Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for...
-- **[Group chat where your AI talks behind your back](https://construct22.com/)**  
-  Hacker News | 709 points | 290 comments | 27 Nov
-- **[datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/)**  
-  Simon Willison | 27 Nov
-  Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44. Tags: model-context-protocol, datasette
-- **[States sue SpaceX to stop Grok from generating child sex images, revenge porn](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform)**  
-  Hacker News | 389 points | 242 comments | 28 Nov
-
-## Reusable code
 Nothing notable in this period.
 
+## Trending AI tools
+- **[Show HN: Fleetlayer – Framework for running many AI agents on multiple machines](https://fleetlayer.ai/)**  
+  Hacker News | 31 points | 21 comments | 28 Nov
+- **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)**  
+  GitHub (new and rising) | 3.0K stars | about 799 stars a day | Assembly | MIT | created 25 Nov
+  Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc...
+- **[erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)**  
+  GitHub (new and rising) | 855 stars | about 133 stars a day | Rust | MIT | created 22 Nov
+  Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.
+
+## What users are saying
+- **[Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html)**  
+  Hacker News | 918 points | 359 comments | 28 Nov
+- **[Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)**  
+  Simon Willison | 28 Nov
+  An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If...
+- **[I'm Scared of AI](https://thesoapbox.email/archive/3)**  
+  Hacker News | 219 points | 255 comments | 27 Nov
+- **[datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/)**  
+  Simon Willison | 28 Nov
+  Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability...
+- **[Woman evicted after landlord's AI assistant told her she could delay rent](https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai)**  
+  Hacker News | 220 points | 179 comments | 28 Nov
+
+## Reusable code
+- **[mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt)**  
+  GitHub (popular templates) | 7.8K stars | Rust | MIT
+  A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.
+
 ## AI for integration
-- **[How to Automate Workflows with AI Agents: A Step-by-Step Build Plan](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk1PUnBxb1l4eG1xZkYwQmVmS0tGVmJ6TFhxeDZxeGl4NGM0enV0ejlhVkttVUx6T3BKdDFJdEhaNV9VOWp4X2Q0cFBMUDlwZVJ6d0RVWGZBc0xvUVJFaFlWTnoybEJnLS1Rbjd0dTd6STcybUFiV3lzaFV4clpUQ3Z3SmdBN1AwWk1ReUQ0eVNialI3bzR0cmxxM3dmZGQybWhLSjl3ZEp4dw?oc=5)**  
-  Reply | 26 Nov
-- **[RHONDOS Completes Acquisition of PowerConnect for SAP® Solutions](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWFqSGR0ejBrQXQtdkEzamZsQklvNVlaZUkxQ2hKLTYwc0VTa19PRFFHaFlGaWJ4RlNJZUFUTzFpbGRqclRYZVhRUUhpcDY3TVBnR2dQNm5QWk9DajJZRnctbk5TeWhyc0NUb3lUZUZZNlVzaWp2SXJkVjZEeFpQNnc4NXZjQ2kzdlJJeEx2VXNNS1U3TWhtLUZucHpwVmhEYXFBUUdudVNaaHRRQWNFMFF5WDZjYk1GWENmZWlYNmhWN2NvcVk3bjU3eGljVjVf?oc=5)**  
-  GlobeNewswire | 24 Nov
-- **[Salesforce Paid $36 and Stock for MuleSoft; Now Worth $50.02](https://news.google.com/rss/articles/CBMijgFBVV95cUxQWm13TXEzWFIxSHRFeXFFNGVGOVg0Z0NqNlhPeEc0R1ZRdXJfdzkwLUJFX056R3NsQV96VEtsSUFnYTBNVWNsd08wd0FNUGhIam05bVltOHhXYzM5VjhUTmxzSnhiNVJQQmo0WG5QWkkyRk50ZXlxSFNZbWlfbmJkNk9aRlQwYVNxVXktVkRB?oc=5)**  
-  FourWeekMBA | 26 Nov
-- **[Azure-Samples/Legacy-Modernization-Agents](https://github.com/Azure-Samples/Legacy-Modernization-Agents)**  
-  GitHub (Azure AI samples) | 235 stars | C# | MIT
-  AI-powered COBOL to Java Quarkus modernization agents using Microsoft Agent Framework. Automates legacy mainframe code modernization with intelligent agents for analysis...
+- **[Top 10+ SAP Workload Automation Tools](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JNUZsenV4aTlTTjU4bkoyd2xMeGhIWl9vbm1vamJldDRBQmJPZkxIZEdYeGl2Z1piM21hNHl3eTlxb2tOcFlxOE9NSWFwSWk3U3pHMnRvcWxVdw?oc=5)**  
+  AIMultiple | 24 Nov
+- **[Live at World Tour NYC: Meet the People Building Salesforce on Salesforce](https://news.google.com/rss/articles/CBMigwFBVV95cUxQNjUtaEVkMkdkUkpIRzZ5S1dTVXlNMzhSbEhCTnBBTzNSZU4xTk9TYndLSjh0cno4dU9GRnBKY190TF9KZzIybVJzOXM5SGY5cTRDQmRIQkNYaE1QNkxMSmFObVNkcVoyRWdVWDZ1WlN5ZnFJZGNta3A1MkVVUXIwWGRDVQ?oc=5)**  
+  Salesforce | 26 Nov
 
 Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Trending does not mean trusted: read a repository before you run its code.
