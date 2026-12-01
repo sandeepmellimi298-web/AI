@@ -1,4 +1,4 @@
-# Gold 22K: ₹11,462 for 1 gram, ▼ ₹107 (Tue 1 Dec, 4:54 AM)
+# Gold 22K: ₹11,462 for 1 gram, no new rate (Tue 1 Dec, 9 AM)
 
 **22K gold, 1 gram: ₹11,462**, ▼ ₹107 (-0.92%) from the closing rate of Friday 27 Nov
 
@@ -19,16 +19,16 @@ With 3% GST, 1 gram of 22K costs about ₹11,806. Making charges are extra. Shop
 
 **Estimate**
 
-- Next official rate (today, about 12 noon): about ₹11,354 for 1 gram of 22K (▼ ₹108), likely between ₹11,241 and ₹11,468.
-- Why: the world gold price fell 0.9% after the last official rate.
+- Next official rate (today, about 12 noon): about ₹11,304 for 1 gram of 22K (▼ ₹158), likely between ₹11,191 and ₹11,417.
+- Why: the world gold price fell 1.4% after the last official rate.
 - Check: the last estimate said ₹11,512 and the official rate came at ₹11,477 (₹35 apart). The last 5 estimates were ₹38 apart on average.
 
 **Forecast for 7 days** (tested model)
 
-- Closing rate of Tuesday 8 Dec: 8 times out of 10 between ₹10,718 and ₹12,028 for 1 gram of 22K.
-- Higher or lower than the last official rate (₹11,462): the chances are about equal.
-- Market now: big swings. The world price moves about 1.8% a day; a normal day is 1.0%. In one week it fell 1.2%, in one month it fell 10.2%.
-- Test: on 648 past days that the model had not seen, the real price was inside the range 79% of the time. In real use so far: inside in 2 of 2.
+- Closing rate of Tuesday 8 Dec: 8 times out of 10 between ₹10,688 and ₹11,955 for 1 gram of 22K.
+- Chance that it is lower than the last official rate (₹11,462): about 60%. The world price already fell after that rate.
+- Market now: big swings. The world price moves about 1.8% a day; a normal day is 1.0%. In one week it rose 4.3%, in one month it fell 9.1%.
+- Test: on 649 past days that the model had not seen, the real price was inside the range 79% of the time. In real use so far: inside in 2 of 2.
 - The model gives a range, not a direction: in tests on 5 years of prices no model could say up or down better than chance.
 
 The estimate and the forecast are calculations from world gold prices. Nobody can know the price in advance. They are not advice to buy or sell.
