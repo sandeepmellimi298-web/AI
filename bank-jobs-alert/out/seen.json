@@ -8,10 +8,12 @@
   "j&k bank": "2026-11-25",
   "karnataka bank": "2026-11-25",
   "nabard": "2026-11-20",
-  "punjab & sind bank": "2026-11-30",
+  "punjab & sind bank": "2026-12-01",
   "punjab national bank": "2026-11-20",
+  "reserve bank of india": "2026-12-01",
   "sidbi": "2026-11-24",
-  "state bank of india": "2026-11-30"
+  "state bank of india": "2026-11-30",
+  "union bank of india": "2026-12-01"
  },
  "items": {
   "bank of baroda|837": "2026-11-25",
@@ -27,9 +29,11 @@
   "j&k bank|clerk": "2026-11-25",
   "karnataka bank|notice": "2026-11-25",
   "nabard|24": "2026-11-20",
+  "punjab & sind bank|171": "2026-12-01",
   "punjab & sind bank|notice": "2026-11-30",
   "punjab national bank|4847": "2026-11-20",
   "punjab national bank|8254": "2026-11-20",
+  "reserve bank of india|40": "2026-12-01",
   "sidbi|6": "2026-11-24",
   "sidbi|63": "2026-11-22",
   "sidbi|68": "2026-11-21",
@@ -39,6 +43,7 @@
   "state bank of india|20": "2026-11-20",
   "state bank of india|21": "2026-11-30",
   "state bank of india|5000": "2026-11-24",
-  "state bank of india|so": "2026-11-20"
+  "state bank of india|so": "2026-11-20",
+  "union bank of india|officer": "2026-12-01"
  }
 }
