@@ -114,15 +114,15 @@
   },
   "2026-12-03 PM": {
    "actual": null,
-   "high": 116715,
-   "low": 114554,
-   "made": "2026-12-04T08:57:18+05:30",
-   "move_percent": -1.14,
-   "spot_now": 3692.58,
+   "high": 115178,
+   "low": 113046,
+   "made": "2026-12-04T15:57:18+05:30",
+   "move_percent": -2.44,
+   "spot_now": 3643.96,
    "spot_then": 3735.2,
    "spread_percent": 0.93,
-   "target": "2026-12-04 AM",
-   "value": 115634
+   "target": "2026-12-04 PM",
+   "value": 114112
   }
  },
  "fixes": {
@@ -319,7 +319,7 @@
    }
   }
  },
- "last_emailed": "2026-12-03 PM|3693",
+ "last_emailed": "2026-12-03 PM|3644",
  "last_shown": "2026-12-03 PM",
  "spot_at_fix": {
   "2026-11-19 AM": 3736.02,
