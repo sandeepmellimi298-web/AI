@@ -1,6 +1,6 @@
 {
   "program": "Gold Rate Alert 1.1",
-  "finished": "2026-12-03T10:27:18+00:00",
+  "finished": "2026-12-04T03:27:18+00:00",
   "sources": [
     {
       "source": "official rates",
@@ -20,44 +20,42 @@
     }
   ],
   "total_items": 1,
-  "title": "Gold 22K: \u20b911,444 for 1 gram, no new rate (Thu 3 Dec, 4 PM)",
-  "latest_rate": "2026-12-02 PM",
-  "new_rate": false,
-  "rates_saved": 22,
-  "price_1_gram": 11444,
+  "title": "Gold 22K: \u20b911,697 for 1 gram, \u25b2 \u20b9253 (Fri 4 Dec, 9 AM)",
+  "latest_rate": "2026-12-03 PM",
+  "new_rate": true,
+  "rates_saved": 24,
+  "price_1_gram": 11697,
   "estimate": {
-    "made": "2026-12-03T15:57:18+05:30",
-    "value": 117347,
-    "low": 116174,
-    "high": 118521,
-    "move_percent": 2.54,
-    "spread_percent": 1.0,
-    "spot_then": 3628.23,
-    "spot_now": 3720.43,
-    "target": "2026-12-03 PM",
+    "made": "2026-12-04T08:57:18+05:30",
+    "value": 115634,
+    "low": 114554,
+    "high": 116715,
+    "move_percent": -1.14,
+    "spread_percent": 0.93,
+    "spot_then": 3735.2,
+    "spot_now": 3692.58,
+    "target": "2026-12-04 AM",
     "actual": null
   },
   "forecast": {
-    "made": "2026-12-03T15:57:18+05:30",
-    "target": "2026-12-10",
-    "trading_days": 5.01,
-    "middle": 117347,
-    "low": 111224,
-    "high": 123807,
-    "official": 114439,
-    "chance_lower": 0.274,
+    "made": "2026-12-04T08:57:18+05:30",
+    "target": "2026-12-11",
+    "trading_days": 5.3,
+    "middle": 115634,
+    "low": 109353,
+    "high": 122275,
+    "official": 116969,
+    "chance_lower": 0.604,
     "level": 0.8,
-    "move_now": 1.79,
+    "move_now": 1.81,
     "move_normal": 1.02,
-    "change_week": 3.3,
-    "change_month": -7.3,
-    "tested": 648,
+    "change_week": 6.6,
+    "change_month": -4.3,
+    "tested": 649,
     "inside": 513,
-    "prices_until": "2026-12-02",
-    "live_total": 4,
-    "live_inside": 4
+    "prices_until": "2026-12-03",
+    "live_total": 5,
+    "live_inside": 5
   },
-  "notes": [
-    "There is no new official rate today so far. IBJA gives no rate on public holidays."
-  ]
+  "notes": []
 }
