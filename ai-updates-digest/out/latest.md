@@ -1,86 +1,70 @@
-# AI Updates Digest - Thursday, 03 December 2026
+# AI Updates Digest - Friday, 04 December 2026
 
-20 items from the last 36 hours. Items sent on earlier days are left out.
+15 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Azure-Samples/healthcare-agent-orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator): This item helps build customizable agents for healthcare tasks using tools like Microsoft 365 and Teams.
-2. [ai-timon/timon](https://github.com/ai-timon/timon): Timon is a tool to manage AI agents together.
-3. [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything): App detects AI-generated UIs and helps fix them.
-4. [Objections to "AI"](https://eugenrochko.com/robots): People have concerns about the use of artificial intelligence.
-5. [Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/reuse-your-biztalk-host-integration-artifacts-in-logic-apps/ba-p/4578480): Reuse BizTalk artifacts in Logic Apps for integrating mainframe systems.
+1. [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit): Intuit and OpenAI create NightFalcon to secure workflows using business context and cyber tech.
+2. [GameMaker adopts Godot's AI policy, hoping to establish consistency](https://gamemaker.io/en/blog/gamemaker-ai-contributions): GameMaker adopts Godot's AI policy for consistent rules.
+3. [A philosopher’s take on AI: Responsibility must rest in human hands](https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/): Philosopher says humans must control AI.
+4. [A fictional, and simplified, account of an AI-enabled attack](https://ai-killchain.airwars.org): A story about a fake attack using artificial intelligence.
+5. [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills): New open-source tools help coding agents like Claude create videos.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
 
 ## In 30 seconds
-- [Objections to "AI"](https://eugenrochko.com/robots)
-- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)
-- [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
 
 ## Releases
-- **[The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)**  
+- **[Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)**  
   OpenAI | 3 Dec
-  OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
-- **[Accurate scientific data curation and citation verification with Google Antigravity](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)**  
-  Google DeepMind | 1 Dec
-  New Scientific Literature customizations to turn papers into datasets and verified manuscripts.
-- **[Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding](https://mistral.ai/news/keyrings-textorca-watermark/)**  
-  Mistral AI | 2 Dec
-- **[Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2)**  
-  Hugging Face | 2 Dec
-- **[How Leave a Nest’s CIO caught an outdated slide with his dot](https://openai.com/business/customer-stories/leave-a-nest)**  
+  NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
+- **[Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)**  
+  Google AI | 3 Dec
+  Mid-conversation instruction and tool changes preview
+- **[A philosopher’s take on AI: Responsibility must rest in human hands](https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/)**  
+  Microsoft AI news | 3 Dec
+  The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source.
+- **[Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)**  
+  Hugging Face | 4 Dec
+- **[How we measure alignment](https://openai.com/index/how-we-measure-alignment)**  
   OpenAI | 3 Dec
-  The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
+  We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
 
 ## Trending AI tools
-- **[qianyiai/KuroCat](https://github.com/qianyiai/KuroCat)**  
-  GitHub (new and rising) | 2.6K stars | about 224 stars a day | Rust | MIT | created 21 Nov
-  KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)
-- **[xikhar/papercraft](https://github.com/xikhar/papercraft)**  
-  GitHub (new and rising) | 2.6K stars | about 216 stars a day | JavaScript | MIT | created 21 Nov
-  Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style
-- **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)**  
-  GitHub (new and rising) | 2.4K stars | about 103 stars a day | JavaScript | MIT | created 10 Nov
-  Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
-- **[JimLiu/open-artifact](https://github.com/JimLiu/open-artifact)**  
-  GitHub (new and rising) | 902 stars | about 56 stars a day | TypeScript | Apache-2.0 | created 17 Nov
-  Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards...
-- **[ai-timon/timon](https://github.com/ai-timon/timon)**  
-  GitHub (new and rising) | 867 stars | about 32 stars a day | TypeScript | AGPL-3.0 | created 6 Nov
-  Timon is an Agentic Workstation who let you orchestrates all your AI agents in the same place
+- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)**  
+  GitHub (new and rising) | 1.2K stars | about 70 stars a day | Python | MIT | created 17 Nov
+  Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time...
 
 ## What users are saying
-- **[Objections to "AI"](https://eugenrochko.com/robots)**  
-  Hacker News | 466 points | 681 comments | 2 Dec
-- **[Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/)**  
-  Simon Willison | 3 Dec
-- **[Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)**  
-  Hacker News | 479 points | 310 comments | 3 Dec
-- **[datasette 1.0a47](https://simonwillison.net/2026/Dec/2/datasette/)**  
-  Simon Willison | 3 Dec
-  Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many...
-- **[Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)**  
-  Hacker News | 454 points | 202 comments | 1 Dec
+- **[Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)**  
+  Hacker News | 984 points | 225 comments | 3 Dec
+- **[Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/)**  
+  Simon Willison | 4 Dec
+- **[A fictional, and simplified, account of an AI-enabled attack](https://ai-killchain.airwars.org)**  
+  Hacker News | 533 points | 412 comments | 3 Dec
+- **[datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/)**  
+  Simon Willison | 4 Dec
+  Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they...
+- **[GameMaker adopts Godot's AI policy, hoping to establish consistency](https://gamemaker.io/en/blog/gamemaker-ai-contributions)**  
+  Hacker News | 240 points | 270 comments | 2 Dec
 
 ## Reusable code
-Nothing notable in this period.
+- **[zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills)**  
+  GitHub (new reusable code) | 3.3K stars | about 48 stars a day | created 27 Sep
+  Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.
 
 ## AI for integration
-- **[Azure-managed certificates for custom domains are now available again in Azure API Management](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-managed-certificates-for-custom-domains-are-now-available/ba-p/4578818)**  
-  Azure Integration Services blog | 3 Dec
-  We are pleased to announce that the creation of Azure-managed certificates for custom domains in Azure API Management has resumed, effective December 1, 2026. The creation of...
-- **[PATH vs SAP - UiPath Inc. vs SAP SE](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rbzFFc1djODJnb0psX1gzZFJiNHdKNW4wSVJiTEswTUQ3MnRtOWVSaVVGT2tQUDNwOW56dHNtblZHWXVpQ0ZtZkd1WWxDdENxU1JSeU9fVDdmZw?oc=5)**  
-  Quantisnow | 1 Dec
-- **[Salesforce and OpenAI launch ChatGPTforce for voice-enabled CRM](https://news.google.com/rss/articles/CBMisgFBVV95cUxNbVVLM1Vnakx4MHV6ZndfNGZWdkdvSWRMRzltVEx4TmJmRndyd0VlejByUHlYdUlGS0RvcENtNkpOQmRhSkdFN1duazFTUndJSmVkVUJsRXFYN1ZvMmNGWDRwWlNyY2xXQ1h4NjREbTNDbFpoaFV5cThZVWhWZ3VlcHlyUWREWUlic3pEcVVHc3JmakNHdEl3ZVA1bWQ0TFRCc2hjQmgxNlJRLTJYM3dkMW1n?oc=5)**  
-  scanx.trade | 3 Dec
-- **[Azure-Samples/healthcare-agent-orchestrator](https://github.com/Azure-Samples/healthcare-agent-orchestrator)**  
-  GitHub (Azure AI samples) | 216 stars | Python | MIT
-  Facilitates creating modular specialized agents that coordinate across diverse data types and tools like M365 and Teams to assist multi-disciplinary healthcare workflows—such as...
-- **[Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/reuse-your-biztalk-host-integration-artifacts-in-logic-apps/ba-p/4578480)**  
-  Azure Integration Services blog | 2 Dec
-  Mainframe and midrange systems still run the transactions that matter most: payments, policies, claims, orders and inventory. For two decades, Microsoft Host Integration Server...
+- **[The Observer and consulting partner AND Digital win two BIMA Awards](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRzByYmg3WlN0dVEyOERlUjZROWlFZllkbmtIcl9rTjhKNkxnU244MGlBdnhSZllFTTUwbjBzV1ZkSUlWQVNiMzVMMkZFR3pKcmI5ellGbzlrUG9lRXE2NGY5R2pwR2Q1TXpxTDdpb1poc1RQTlhnOHNIZWZxSnVZbm12a3FtanN2WW5Sa2JEZVowc2FHd3hkYk1pYTJlUG55UllxODFpaWzSAa4BQVVfeXFMUFprOC1rdUltOVdDa3JaR19Yc1lpMFlqdEMzSWRnZVFfSF90NnY4Rmt6N0JidDdUX3NoVlNSMXB5UWwzZk9SQ2ctV1NRU1BETVA1dUE1d0ROUEpZNjVONTNsSnhtazJpckxJWFZNSlJPT3V1OGxON1haU25nb0xBbFhuNE9JbWxhNU5jdS1HUWdBeVB2UE9WcjEyb19Dd25GQUpGSHJxZ3UtZ0tUUVVn?oc=5)**  
+  Consultancy.uk | 30 Nov
+- **[SAP Process Integration with n8n](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WWEwzNzIxQnBKOFYzZUlETFJGN2dyZ2trRy1CaUNJZDVUSFUzVWJhSE9MMlE2VkgwRG5nck9SbjhjeXZEMEVXVTlHY3AzR0FTVGRwNnE3Z09fOGZzaEpHQVhXZXQ?oc=5)**  
+  E3-Magazin | 3 Dec
+- **[Salesforce has built its business through deals, from Demandware and Slack to Fin and Braze](https://news.google.com/rss/articles/CBMijgFBVV95cUxNTmhvS0VkQUpaTWZXVzNvTmhyclBRMXhOZWhaZGZ2RG5RXzNDV25ZR1I0V05felFkdDZWNFFIQlB6enl4V3VCLVFUU08zY2oydXlmRlBRMHB4RWpBUEh3TnEtUkdZamtjUkhQbmtOSGhDT3VuVFduUnY1V0E5aWYzQzlTa0VXYlg3MWs4M3dB?oc=5)**  
+  qz.com | 3 Dec
 
 Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Trending does not mean trusted: read a repository before you run its code.
