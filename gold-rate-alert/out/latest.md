@@ -1,8 +1,8 @@
-# Gold 22K: ₹11,518 for 1 gram, no new rate (Sat 5 Dec, 4 PM)
+# Gold 22K: ₹11,518 for 1 gram, no new rate (Sun 6 Dec, 12:16 AM)
 
 **22K gold, 1 gram: ₹11,518**, ▼ ₹178 (-1.53%) from the closing rate of Thursday 3 Dec
 
-Official rate of IBJA: the closing rate of yesterday. Without GST.
+Official rate of IBJA: the closing rate of Friday 4 Dec. Without GST.
 
 | Gold | 1 gram | 8 grams | 10 grams |
 | --- | ---: | ---: | ---: |
@@ -14,12 +14,12 @@ With 3% GST, 1 gram of 22K costs about ₹11,864. Making charges are extra. Shop
 **Change** (22K, 1 gram)
 
 - From the closing rate of Thursday 3 Dec: ▼ ₹178 (-1.53%)
-- From the opening rate of yesterday: ▲ ₹46 (+0.40%)
+- From the opening rate of Friday 4 Dec: ▲ ₹46 (+0.40%)
 - From the closing rate of Friday 27 Nov: ▼ ₹51 (-0.44%)
 
 **Estimate**
 
-- Next official rate (Monday 7 Dec, about 12 noon): about ₹11,980 for 1 gram of 22K (▲ ₹462), likely between ₹11,830 and ₹12,131.
+- Next official rate (tomorrow, about 12 noon): about ₹11,980 for 1 gram of 22K (▲ ₹462), likely between ₹11,830 and ₹12,131.
 - Why: the world gold price rose 4.0% after the last official rate.
 - Check: the last estimate said ₹11,796 and the official rate came at ₹11,472 (₹324 apart). The last 9 estimates were ₹106 apart on average.
 
@@ -31,7 +31,7 @@ With 3% GST, 1 gram of 22K costs about ₹11,864. Making charges are extra. Shop
 - Test: on 649 past days that the model had not seen, the real price was inside the range 79% of the time. In real use so far: inside in 6 of 6.
 - The model gives a range, not a direction: in tests on 5 years of prices no model could say up or down better than chance.
 
-Today is Saturday. There is no new official rate on Saturday and Sunday, and the world gold market is closed. The next official rate comes on Monday 7 Dec at about 12 noon.
+Today is Sunday. There is no new official rate on Saturday and Sunday, and the world gold market is closed. The next official rate comes tomorrow at about 12 noon.
 
 The estimate and the forecast are calculations from world gold prices. Nobody can know the price in advance. They are not advice to buy or sell.
 
