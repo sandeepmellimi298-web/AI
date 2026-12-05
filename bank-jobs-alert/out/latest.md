@@ -1,6 +1,6 @@
-# Bank Jobs Alert - Friday, 04 December 2026
+# Bank Jobs Alert - Saturday, 05 December 2026
 
-No new bank job notices in the last 36 hours.
+1 new items from the last 36 hours. Items sent on earlier days are left out.
 
 ## Government banks
 
@@ -8,7 +8,7 @@ No new notices.
 
 ## Private banks
 
-No new notices.
+- **J&K Bank**: [JK Bank Apprentice Recruitment 2026: Notification OUT For 614 Posts, Download PDF](https://news.google.com/rss/articles/CBMib0FVX3lxTFBxN3NvSDl4cGxzUlUxMkpxREdXM1IwNE0wTE0yblhhNUZQNm95UDhyTTEzdWhodnVNbmVRVmJvMlRMbFVfbTZYbnBOTjBDUFVVdHZkb0pVdXlaQi1CSDZSRC1YXzFpa3NwQ1ZReG9odw?oc=5) (614 posts, Career Power, 5 Dec)
 
 ---
 
