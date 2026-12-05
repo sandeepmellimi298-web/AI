@@ -1,6 +1,6 @@
 {
   "program": "Gold Rate Alert 1.1",
-  "finished": "2026-12-05T03:27:20+00:00",
+  "finished": "2026-12-05T10:27:17+00:00",
   "sources": [
     {
       "source": "official rates",
@@ -20,13 +20,13 @@
     }
   ],
   "total_items": 1,
-  "title": "Gold 22K: \u20b911,518 for 1 gram, \u25bc \u20b9178 (Sat 5 Dec, 9 AM)",
+  "title": "Gold 22K: \u20b911,518 for 1 gram, no new rate (Sat 5 Dec, 4 PM)",
   "latest_rate": "2026-12-04 PM",
-  "new_rate": true,
+  "new_rate": false,
   "rates_saved": 26,
   "price_1_gram": 11518,
   "estimate": {
-    "made": "2026-12-05T08:57:20+05:30",
+    "made": "2026-12-05T15:57:17+05:30",
     "value": 119805,
     "low": 118296,
     "high": 121313,
@@ -38,19 +38,19 @@
     "actual": null
   },
   "forecast": {
-    "made": "2026-12-05T08:57:20+05:30",
+    "made": "2026-12-05T15:57:17+05:30",
     "target": "2026-12-11",
     "trading_days": 4.52,
     "middle": 119805,
-    "low": 113827,
-    "high": 126097,
+    "low": 113869,
+    "high": 126050,
     "official": 115184,
-    "chance_lower": 0.162,
+    "chance_lower": 0.161,
     "level": 0.8,
-    "move_now": 1.8,
+    "move_now": 1.79,
     "move_normal": 1.02,
-    "change_week": 5.0,
-    "change_month": -6.2,
+    "change_week": 3.9,
+    "change_month": -7.1,
     "tested": 649,
     "inside": 513,
     "prices_until": "2026-12-04",
