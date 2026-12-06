@@ -5,11 +5,11 @@
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/): A tool for helping people work with and understand data in a database called SQLite.
-2. [wrong-nebula/forma](https://github.com/wrong-nebula/forma): A new Rust project recreates Blender for AI, with 3D modeling and a command-line interface.
-3. [Salesforce and OpenAI unveil ChatGPTforce for business tasks](https://news.google.com/rss/articles/CBMiekFVX3lxTFB2Rl9mcXlWZTdHMEJJNUZXTF92S0U3OU5mZnNkVHoyNmN1d2V1aXlYRExGMFVENE8yVlo5bHBiVWhnNWdodzMwVFpxN3I2ajZXaHRIa01KUEwySmJnQ0VQTUgtbHVmS3A0Tzl0M0dUbk9OeFIwaGlGcXZB0gGOAUFVX3lxTE5KVWh1WjB5WFhmb2E2NnBkT2daZmlTVnJRbUhLNHhwOGpVbm5aSlBsLUk3R2FEU1c1a2hKUU5VR1VWNGtlSTA0SDZxY0lhajZXNXQxcDZNa2gyc2k4blVleVh4M1NtVWhKUEtjdnBCODhqaWZnSFNYcmFjVEo5eU55TTFNdVJkMms5WEdkeFE?oc=5): Salesforce and OpenAI launch ChatGPTforce to help with business tasks.
-4. [RunMyJobs: Pros, Cons & 19 Features](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfQjBweHJBYWlydkNIdHo2TWliZC1fdVUwVTBoamFzemtUZ21taExlM25TNkdNbzd0S3NhSHNDSndZZnBsdGk0?oc=5): Article discusses pros, cons, and 19 features of RunMyJobs.
-5. [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/): New version 0.2a0 of Datasette adds a command for LLM integration.
+1. [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/): A tool for analyzing data in SQLite using AI.
+2. [wrong-nebula/forma](https://github.com/wrong-nebula/forma): A new Rust version of Blender for AI, with 3D modeling and command-line tools.
+3. [Salesforce and OpenAI unveil ChatGPTforce for business tasks](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlVodVoweVhYZm9hNjZwZE9nWmZpU1ZyUW1ISzR4cDhqVW5uWkpQbC1JN0dhRFNXNWtoSlFOVUdVVjRrZUkwNEg2cWNJYWo2VzV0MXA2TWtoMnNpOG5VZXlYeDNTbVVoSlBLY3ZwQjg4amlmZ0hTWHJhY1RKOXlOeU0xTXVSZDJrOVhHZHhR0gGOAUFVX3lxTE5KVWh1WjB5WFhmb2E2NnBkT2daZmlTVnJRbUhLNHhwOGpVbm5aSlBsLUk3R2FEU1c1a2hKUU5VR1VWNGtlSTA0SDZxY0lhajZXNXQxcDZNa2gyc2k4blVleVh4M1NtVWhKUEtjdnBCODhqaWZnSFNYcmFjVEo5eU55TTFNdVJkMms5WEdkeFE?oc=5): Salesforce and OpenAI launch ChatGPTforce to help with business tasks.
+4. [RunMyJobs: Pros, Cons & 19 Features](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfQjBweHJBYWlydkNIdHo2TWliZC1fdVUwVTBoamFzemtUZ21taExlM25TNkdNbzd0S3NhSHNDSndZZnBsdGk0?oc=5): Article discusses pros, cons, and features of RunMyJobs software.
+5. [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/): My AI created something on its own.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
@@ -24,21 +24,21 @@ Nothing notable in this period.
 
 ## Trending AI tools
 - **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)**  
-  GitHub (new and rising) | 9.9K stars | about 3.0K stars a day | Rust | GPL-3.0 | created 2 Dec
+  GitHub (new and rising) | 10.6K stars | about 2.9K stars a day | Rust | GPL-3.0 | created 2 Dec
   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 
 ## What users are saying
 - **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)**  
-  Hacker News | 924 points | 668 comments | 5 Dec
+  Hacker News | 1109 points | 745 comments | 5 Dec
 - **[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/)**  
   Simon Willison | 6 Dec
 - **[My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)**  
-  Hacker News | 797 points | 411 comments | 5 Dec
+  Hacker News | 805 points | 417 comments | 5 Dec
 - **[datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/)**  
   Simon Willison | 6 Dec
   Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command...
-- **[Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security)**  
-  Hacker News | 402 points | 237 comments | 4 Dec
+- **[Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals)**  
+  Hacker News | 362 points | 239 comments | 6 Dec
 
 ## Reusable code
 Nothing notable in this period.
@@ -48,7 +48,7 @@ Nothing notable in this period.
   shattered.io | 3 Dec
 - **[RunMyJobs: Pros, Cons & 19 Features](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfQjBweHJBYWlydkNIdHo2TWliZC1fdVUwVTBoamFzemtUZ21taExlM25TNkdNbzd0S3NhSHNDSndZZnBsdGk0?oc=5)**  
   AIMultiple | 30 Nov
-- **[Salesforce and OpenAI unveil ChatGPTforce for business tasks](https://news.google.com/rss/articles/CBMiekFVX3lxTFB2Rl9mcXlWZTdHMEJJNUZXTF92S0U3OU5mZnNkVHoyNmN1d2V1aXlYRExGMFVENE8yVlo5bHBiVWhnNWdodzMwVFpxN3I2ajZXaHRIa01KUEwySmJnQ0VQTUgtbHVmS3A0Tzl0M0dUbk9OeFIwaGlGcXZB0gGOAUFVX3lxTE5KVWh1WjB5WFhmb2E2NnBkT2daZmlTVnJRbUhLNHhwOGpVbm5aSlBsLUk3R2FEU1c1a2hKUU5VR1VWNGtlSTA0SDZxY0lhajZXNXQxcDZNa2gyc2k4blVleVh4M1NtVWhKUEtjdnBCODhqaWZnSFNYcmFjVEo5eU55TTFNdVJkMms5WEdkeFE?oc=5)**  
+- **[Salesforce and OpenAI unveil ChatGPTforce for business tasks](https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlVodVoweVhYZm9hNjZwZE9nWmZpU1ZyUW1ISzR4cDhqVW5uWkpQbC1JN0dhRFNXNWtoSlFOVUdVVjRrZUkwNEg2cWNJYWo2VzV0MXA2TWtoMnNpOG5VZXlYeDNTbVVoSlBLY3ZwQjg4amlmZ0hTWHJhY1RKOXlOeU0xTXVSZDJrOVhHZHhR0gGOAUFVX3lxTE5KVWh1WjB5WFhmb2E2NnBkT2daZmlTVnJRbUhLNHhwOGpVbm5aSlBsLUk3R2FEU1c1a2hKUU5VR1VWNGtlSTA0SDZxY0lhajZXNXQxcDZNa2gyc2k4blVleVh4M1NtVWhKUEtjdnBCODhqaWZnSFNYcmFjVEo5eU55TTFNdVJkMms5WEdkeFE?oc=5)**  
   Chosunbiz | 4 Dec
 
 Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
