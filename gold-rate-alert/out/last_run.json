@@ -1,6 +1,6 @@
 {
   "program": "Gold Rate Alert 1.1",
-  "finished": "2026-12-06T13:37:15+00:00",
+  "finished": "2026-12-06T18:44:27+00:00",
   "sources": [
     {
       "source": "official rates",
@@ -20,13 +20,13 @@
     }
   ],
   "total_items": 1,
-  "title": "Gold 22K: \u20b911,518 for 1 gram, no new rate (Sun 6 Dec, 7:07 PM)",
+  "title": "Gold 22K: \u20b911,518 for 1 gram, no new rate (Mon 7 Dec, 12:14 AM)",
   "latest_rate": "2026-12-04 PM",
   "new_rate": false,
   "rates_saved": 26,
   "price_1_gram": 11518,
   "estimate": {
-    "made": "2026-12-06T19:07:15+05:30",
+    "made": "2026-12-07T00:14:27+05:30",
     "value": 119805,
     "low": 118296,
     "high": 121313,
@@ -38,14 +38,14 @@
     "actual": null
   },
   "forecast": {
-    "made": "2026-12-06T19:07:15+05:30",
-    "target": "2026-12-11",
-    "trading_days": 4.52,
+    "made": "2026-12-07T00:14:27+05:30",
+    "target": "2026-12-14",
+    "trading_days": 5.48,
     "middle": 119805,
-    "low": 113869,
-    "high": 126050,
+    "low": 113287,
+    "high": 126698,
     "official": 115184,
-    "chance_lower": 0.161,
+    "chance_lower": 0.184,
     "level": 0.8,
     "move_now": 1.79,
     "move_normal": 1.02,
@@ -57,7 +57,5 @@
     "live_total": 6,
     "live_inside": 6
   },
-  "notes": [
-    "Today is Sunday. There is no new official rate on Saturday and Sunday, and the world gold market is closed. The next official rate comes tomorrow at about 12 noon."
-  ]
+  "notes": []
 }
