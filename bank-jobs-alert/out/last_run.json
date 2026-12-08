@@ -1,21 +1,21 @@
 {
   "version": "1.0",
-  "finished": "2026-12-08T02:37:43+00:00",
+  "finished": "2026-12-08T13:37:27+00:00",
   "python": "3.14.4",
-  "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "system": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
   "window_hours": 36.0,
-  "total_items": 2,
+  "total_items": 3,
   "groups": {
     "government": 2,
     "private": 0,
-    "other": 0
+    "other": 1
   },
   "sources": [
     {
       "source": "News search 1",
       "query": "bank recruitment 2026 notification apply online when:2d",
       "ok": true,
-      "fetched": 78,
+      "fetched": 100,
       "kept": 2
     },
     {
@@ -23,34 +23,34 @@
       "query": "bank vacancy 2026 apply online when:2d",
       "ok": true,
       "fetched": 100,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "News search 3",
       "query": "(SBI OR IBPS OR RBI OR NABARD OR SIDBI) recruitment notification when:2d",
       "ok": true,
-      "fetched": 33,
+      "fetched": 42,
       "kept": 0
     },
     {
       "source": "News search 4",
       "query": "(\"Bank of Baroda\" OR \"Punjab National Bank\" OR \"Canara Bank\" OR \"Union Bank of India\" OR \"Indian Bank\" OR \"Bank of India\") recruitment when:2d",
       "ok": true,
-      "fetched": 21,
+      "fetched": 40,
       "kept": 0
     },
     {
       "source": "News search 5",
       "query": "(\"Central Bank of India\" OR \"UCO Bank\" OR \"Bank of Maharashtra\" OR \"Indian Overseas Bank\" OR \"Punjab & Sind Bank\" OR \"India Post Payments Bank\" OR \"Gramin Bank\") recruitment when:2d",
       "ok": true,
-      "fetched": 4,
+      "fetched": 9,
       "kept": 0
     },
     {
       "source": "News search 6",
       "query": "(\"HDFC Bank\" OR \"ICICI Bank\" OR \"Axis Bank\" OR \"Kotak Mahindra Bank\" OR \"IndusInd Bank\" OR \"IDFC FIRST Bank\" OR \"Yes Bank\") (recruitment OR hiring OR hire) when:2d",
       "ok": true,
-      "fetched": 8,
+      "fetched": 9,
       "kept": 0
     },
     {
@@ -73,9 +73,9 @@
     "ok": true,
     "model": "phi4-mini",
     "ollama": "0.40.16",
-    "items": 2,
-    "picks": 1,
-    "sentences": 1,
+    "items": 3,
+    "picks": 3,
+    "sentences": 3,
     "by_meaning": true,
     "files": [
       "alert-2026-12-08.html",
@@ -84,6 +84,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 6.2
+    "seconds": 15.3
   }
 }
