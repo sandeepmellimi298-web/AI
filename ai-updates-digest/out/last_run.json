@@ -1,33 +1,33 @@
 {
   "version": "1.0",
-  "finished": "2026-12-07T11:47:02+00:00",
+  "finished": "2026-12-08T02:23:37+00:00",
   "python": "3.14.4",
-  "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
-  "window_hours": 84.0,
-  "total_items": 9,
+  "system": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+  "window_hours": 36.0,
+  "total_items": 15,
   "sections": {
-    "releases": 0,
+    "releases": 2,
     "tools": 2,
     "community": 5,
-    "code": 1,
-    "integration": 1
+    "code": 0,
+    "integration": 6
   },
   "sources": [
     {
       "source": "Hacker News",
       "ok": true,
       "optional": false,
-      "fetched": 42,
-      "kept": 5,
-      "seconds": 0.6
+      "fetched": 13,
+      "kept": 3,
+      "seconds": 0.9
     },
     {
       "source": "GitHub",
       "ok": true,
       "optional": false,
-      "fetched": 68,
-      "kept": 1,
-      "seconds": 15.1
+      "fetched": 67,
+      "kept": 2,
+      "seconds": 13.7
     },
     {
       "source": "OpenAI",
@@ -35,14 +35,14 @@
       "optional": false,
       "fetched": 1447,
       "kept": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "source": "Google AI",
       "ok": true,
       "optional": false,
       "fetched": 20,
-      "kept": 0,
+      "kept": 1,
       "seconds": 0.2
     },
     {
@@ -67,14 +67,14 @@
       "optional": false,
       "fetched": 100,
       "kept": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "source": "Hugging Face",
       "ok": true,
       "optional": false,
-      "fetched": 928,
-      "kept": 0,
+      "fetched": 929,
+      "kept": 1,
       "seconds": 0.2
     },
     {
@@ -98,8 +98,8 @@
       "ok": true,
       "optional": false,
       "fetched": 20,
-      "kept": 0,
-      "seconds": 0.1
+      "kept": 3,
+      "seconds": 0.6
     },
     {
       "source": "Azure updates",
@@ -113,8 +113,8 @@
       "source": "News: Logic Apps and AI",
       "ok": true,
       "optional": true,
-      "fetched": 1,
-      "kept": 0,
+      "fetched": 3,
+      "kept": 2,
       "seconds": 0.2
     },
     {
@@ -123,18 +123,18 @@
       "optional": true,
       "fetched": 1,
       "kept": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "source": "News: TIBCO, MuleSoft and AI",
       "ok": true,
       "optional": true,
-      "fetched": 14,
+      "fetched": 15,
       "kept": 1,
-      "seconds": 0.3
+      "seconds": 0.2
     }
   ],
-  "digest_file": "/home/runner/work/AI/AI/ai-updates-digest/out/digest-2026-12-07.html",
+  "digest_file": "/home/runner/work/AI/AI/ai-updates-digest/out/digest-2026-12-08.html",
   "email": {
     "attempted": false,
     "sent": false
@@ -143,17 +143,17 @@
     "ok": true,
     "model": "phi4-mini",
     "ollama": "0.40.16",
-    "items": 9,
+    "items": 15,
     "picks": 5,
     "sentences": 5,
     "by_meaning": true,
     "files": [
-      "digest-2026-12-07.html",
-      "digest-2026-12-07.md",
+      "digest-2026-12-08.html",
+      "digest-2026-12-08.md",
       "latest.html",
       "latest.md"
     ],
     "notes": [],
-    "seconds": 23.8
+    "seconds": 21.9
   }
 }
