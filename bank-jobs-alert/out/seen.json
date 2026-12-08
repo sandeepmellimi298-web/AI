@@ -1,6 +1,6 @@
 {
  "banks": {
-  "bank of baroda": "2026-11-25",
+  "bank of baroda": "2026-12-08",
   "central bank of india": "2026-11-26",
   "exim bank": "2026-11-27",
   "federal bank": "2026-11-20",
@@ -18,6 +18,8 @@
   "union bank of india": "2026-12-01"
  },
  "items": {
+  "bank of baroda|105": "2026-12-08",
+  "bank of baroda|138": "2026-12-08",
   "bank of baroda|837": "2026-11-25",
   "bank of baroda|notice": "2026-11-25",
   "central bank of india|clerk": "2026-11-26",
