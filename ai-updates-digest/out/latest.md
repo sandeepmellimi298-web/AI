@@ -1,73 +1,73 @@
-# AI Updates Digest - Tuesday, 08 December 2026
+# AI Updates Digest - Wednesday, 09 December 2026
 
 16 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Netwrix 1Secure maps the identities and credentials behind AI agents](https://news.google.com/rss/articles/CBMie0FVX3lxTFB1WnZaVU12cnEzNGJJdlNqZVhRREN2LXV6eE1YeWhTYlMwdjE3aFNQWGI2R0Zkc2VLaHZIX1Q0ZV9OQVdFWXp4bVZpX1RnS1lDUGpOTzU2ZmprZjVpdVRrdVFlOHBMYnZJN1k5LWVKZy1WYUJsSzVYZ3MwVQ?oc=5): Netwrix 1Secure links identities to AI agents.
-2. [Azure-Samples/mcp-agent-langchainjs](https://github.com/Azure-Samples/mcp-agent-langchainjs): A serverless AI agent orders burgers using LangChain.js and Model Context Protocol.
-3. [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504): Discussion on whether AI skills are irrelevant.
-4. [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/): Google and Kaggle launch a new AI evaluation challenge.
-5. [What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html): Exploring a fast multiplication method for numbers in AI.
+1. [Logic Apps Standard SDK public preview refresh](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/logic-apps-standard-sdk-public-preview-refresh/ba-p/4578861): The Logic Apps Standard SDK is now in preview mode.
+2. [hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects): DSH-projects explores how humans and AI can best collaborate.
+3. [Announcing managed identity authentication for external Redis cache in Azure API Management](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-managed-identity-authentication-for-external-redis/ba-p/4580414): Azure API Management now lets customers securely connect to Azure Managed Redis using managed identity authentication.
+4. [Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail): A tool for managing multiple Gmail accounts and AI agents.
+5. [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex): Perplexity uses advanced AI to help users and engineers with complex tasks.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
 
 ## In 30 seconds
-- [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504)
-- [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)
-- [Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code](https://getfrostbyte.dev/?via=hn)
+- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)
+- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
+- [Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail)
 
 ## Releases
-- **[Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)**  
-  Google AI | 7 Dec
-  Abstract intersecting boxes
-- **[Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)**  
-  Hugging Face | 8 Dec
+- **[Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)**  
+  OpenAI | 8 Dec
+  Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+- **[Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)**  
+  Google AI | 8 Dec
+  Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.
+- **[Nano Banana 3 brings precise creative control to your images](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/)**  
+  Google DeepMind | 8 Dec
+- **[SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)**  
+  Hugging Face | 9 Dec
+- **[Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)**  
+  OpenAI | 8 Dec
+  See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
 
 ## Trending AI tools
-- **[Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code](https://getfrostbyte.dev/?via=hn)**  
-  Hacker News | 45 points | 30 comments | 8 Dec
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)**  
-  GitHub (new and rising) | 13.5K stars | about 2.3K stars a day | Rust | GPL-3.0 | created 2 Dec
-  A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
-- **[EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)**  
-  GitHub (new and rising) | 915 stars | about 192 stars a day | Rust | Apache-2.0 | created 4 Dec
-  Blender MCP, in Rust. 20x faster tool calls.
+- **[Show HN: Minimail – A Gmail client for multiple accounts and AI agents](https://github.com/riseandignite/minimail)**  
+  Hacker News | 32 points | 13 comments | 8 Dec
+- **[openai/mcpfs](https://github.com/openai/mcpfs)**  
+  GitHub (new and rising) | 3.3K stars | about 466 stars a day | Rust | Apache-2.0 | created 2 Dec
+  MCP Filesystem Tools
+- **[hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects)**  
+  GitHub (new and rising) | 735 stars | about 33 stars a day | JavaScript | MIT | created 17 Nov
+  探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what...
 
 ## What users are saying
-- **[Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504)**  
-  Hacker News | 405 points | 364 comments | 7 Dec
-- **[The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/)**  
-  Simon Willison | 8 Dec
-- **[What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)**  
-  Hacker News | 254 points | 100 comments | 7 Dec
-- **[A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)**  
-  Simon Willison | 8 Dec
-  Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had...
-- **[The Flattening of Culture Enters the A.I. Era](https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era)**  
-  Hacker News | 166 points | 135 comments | 7 Dec
+- **[On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)**  
+  Hacker News | 680 points | 487 comments | 8 Dec
+- **[The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/)**  
+  Simon Willison | 9 Dec
+- **[Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380)**  
+  Hacker News | 547 points | 284 comments | 8 Dec
+- **[Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)**  
+  Simon Willison | 9 Dec
+- **[Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)**  
+  Hacker News | 254 points | 283 comments | 8 Dec
 
 ## Reusable code
 Nothing notable in this period.
 
 ## AI for integration
-- **[Announcing the public preview of Operational Insights in the Unified Dashboard for Azure Logic Apps](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-operational-insights-in-the/ba-p/4577211)**  
+- **[Announcing managed identity authentication for external Redis cache in Azure API Management](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-managed-identity-authentication-for-external-redis/ba-p/4580414)**  
+  Azure Integration Services blog | 9 Dec
+  We are excited to announce support for managed identity authentication for Azure Managed Redis in Azure API Management (APIM), enabling customers to securely connect to their...
+- **[AtScale Appoints Mark Palmer as Chief Product Officer](https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFZERGtNLXRkQjFQSC1lRlBWRGNCeERWYTlPRlktSFJULVZlYWFkRENPOXNLMzlSNE1peUptbWVCMTFBdWx1OUlZcTRZNXkwa0I3SHlJdUdRbnhFUHliQkZyRnZOUU9aUUE4MlJzZmU5Y2IwcThnZ0hVUjZndmtZR0JjR24ybjY5RExmcVVra1FFa2IwZ2pZ?oc=5)**  
+  citybiz | 8 Dec
+- **[Logic Apps Standard SDK public preview refresh](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/logic-apps-standard-sdk-public-preview-refresh/ba-p/4578861)**  
   Azure Integration Services blog | 7 Dec
-  We are excited to announce the public preview of Operational Insights, the first set of capabilities in the new Unified Dashboard for Azure Logic Apps Standard. As organizations...
-- **[Your Monitor's Refresh Rate Shouldn't Change a Drone's Physics. In This Simulator, It Did.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEx2dnR2TWtqT2RZVExVMW5NcGYwa2lHNEhNSEVJclRHMnJqbGZDVGtXc2lUSUdMeS1wcEhuX1JJREVSenpDNmg1blJLV0NMNHpqOERLNkI3Mk92cGd0dXNwdm9iSHR5SnBReDJjNmY5YWhCX2d4bFRLdUZSNlNJZTNZNzVZNXFLVkZycUVYalFSOUhLeFpDUG82RHhZRkphOVFhZ2lSOVZLYXc?oc=5)**  
-  HackerNoon | 7 Dec
-- **[Saviynt Launches Agent Identity Authority to Secure AI and Non-Human Identities](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZXVjWkNYREN0Nkxua3VOZUlsd0NkOXJ6Tktvd2pCallkU0JfMzRSbEJQUS1vWVVXQ2J3VlViVDJMR1BLUjBhWk0zNTlIYzRjTnRodzJqYnJiZ3RFTnFLeGhCamRYUGUtb2QtTTZacndjaHNzYjBsajdzdnM1cjI5eW5mUGsyRmNzVFE5QmZIS2h2ZWtUU0taMWFVQUR1UnJTR1MyVlB3?oc=5)**  
-  FF News | 7 Dec
-- **[Azure-Samples/mcp-agent-langchainjs](https://github.com/Azure-Samples/mcp-agent-langchainjs)**  
-  GitHub (Azure AI samples) | 207 stars | TypeScript | MIT
-  Serverless AI agent using LangChain.js and Model Context Protocol (MCP) integration to order burgers from a burger restaurant
-- **[Logic Apps Aviators Newsletter - December 2026](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/logic-apps-aviators-newsletter-december-2026/ba-p/4579703)**  
-  Azure Integration Services blog | 7 Dec
-  In this issue: Ace Aviator of the Month News from our product group News from our community Ace Aviator of the Month December 2026's Ace Aviator: Francois Malgreve Azure...
-- **[Netwrix 1Secure maps the identities and credentials behind AI agents](https://news.google.com/rss/articles/CBMie0FVX3lxTFB1WnZaVU12cnEzNGJJdlNqZVhRREN2LXV6eE1YeWhTYlMwdjE3aFNQWGI2R0Zkc2VLaHZIX1Q0ZV9OQVdFWXp4bVZpX1RnS1lDUGpOTzU2ZmprZjVpdVRrdVFlOHBMYnZJN1k5LWVKZy1WYUJsSzVYZ3MwVQ?oc=5)**  
-  Help Net Security | 7 Dec
+  Preview. The Logic Apps Standard SDK is in preview and subject to the Supplemental Terms of Use for Microsoft Azure Previews. You tried the Logic Apps Standard SDK in June. You...
 
 Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Trending does not mean trusted: read a repository before you run its code.
