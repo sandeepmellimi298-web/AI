@@ -1,6 +1,6 @@
 {
  "banks": {
-  "bank of baroda": "2026-12-08",
+  "bank of baroda": "2026-12-09",
   "capitec bank": "2026-12-08",
   "central bank of india": "2026-11-26",
   "exim bank": "2026-11-27",
@@ -20,6 +20,7 @@
  },
  "items": {
   "bank of baroda|105": "2026-12-08",
+  "bank of baroda|130": "2026-12-09",
   "bank of baroda|138": "2026-12-08",
   "bank of baroda|243": "2026-12-08",
   "bank of baroda|837": "2026-11-25",
