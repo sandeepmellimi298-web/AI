@@ -1,4 +1,4 @@
-# Gold 22K: ₹11,789 for 1 gram, ▼ ₹24 (Thu 10 Dec, 6:25 AM)
+# Gold 22K: ₹11,789 for 1 gram, no new rate (Thu 10 Dec, 4 PM)
 
 **22K gold, 1 gram: ₹11,789**, ▼ ₹24 (-0.21%) from the closing rate of Tuesday 8 Dec
 
@@ -19,17 +19,19 @@ With 3% GST, 1 gram of 22K costs about ₹12,143. Making charges are extra. Shop
 
 **Estimate**
 
-- Next official rate (today, about 12 noon): about ₹11,907 for 1 gram of 22K (▲ ₹118), likely between ₹11,796 and ₹12,018.
-- Why: the world gold price rose 1.0% after the last official rate.
+- Next official rate (today, after 5 PM): about ₹11,769 for 1 gram of 22K (▼ ₹20), likely between ₹11,659 and ₹11,879.
+- Why: the world gold price fell 0.2% after the last official rate.
 - Check: the last estimate said ₹11,840 and the official rate came at ₹11,732 (₹109 apart). The last 12 estimates were ₹98 apart on average.
 
 **Forecast for 7 days** (tested model)
 
-- Closing rate of Thursday 17 Dec: 8 times out of 10 between ₹11,301 and ₹12,546 for 1 gram of 22K.
+- Closing rate of Thursday 17 Dec: 8 times out of 10 between ₹11,180 and ₹12,388 for 1 gram of 22K.
 - Higher or lower than the last official rate (₹11,789): the chances are about equal.
-- Market now: big swings. The world price moves about 1.7% a day; a normal day is 1.0%. In one week it rose 3.3%, in one month it fell 6.2%.
-- Test: on 650 past days that the model had not seen, the real price was inside the range 79% of the time. In real use so far: inside in 9 of 9.
+- Market now: big swings. The world price moves about 1.7% a day; a normal day is 1.0%. In one week it rose 4.7%, in one month it fell 4.8%.
+- Test: on 649 past days that the model had not seen, the real price was inside the range 80% of the time. In real use so far: inside in 9 of 9.
 - The model gives a range, not a direction: in tests on 5 years of prices no model could say up or down better than chance.
+
+There is no new official rate today so far. IBJA gives no rate on public holidays.
 
 The estimate and the forecast are calculations from world gold prices. Nobody can know the price in advance. They are not advice to buy or sell.
 
