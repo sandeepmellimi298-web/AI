@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "finished": "2026-12-10T17:10:47+00:00",
+  "finished": "2026-12-11T02:37:44+00:00",
   "python": "3.14.4",
   "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "window_hours": 36.0,
@@ -15,7 +15,7 @@
       "source": "News search 1",
       "query": "bank recruitment 2026 notification apply online when:2d",
       "ok": true,
-      "fetched": 100,
+      "fetched": 93,
       "kept": 0
     },
     {
@@ -29,21 +29,21 @@
       "source": "News search 3",
       "query": "(SBI OR IBPS OR RBI OR NABARD OR SIDBI) recruitment notification when:2d",
       "ok": true,
-      "fetched": 49,
+      "fetched": 47,
       "kept": 0
     },
     {
       "source": "News search 4",
       "query": "(\"Bank of Baroda\" OR \"Punjab National Bank\" OR \"Canara Bank\" OR \"Union Bank of India\" OR \"Indian Bank\" OR \"Bank of India\") recruitment when:2d",
       "ok": true,
-      "fetched": 28,
+      "fetched": 26,
       "kept": 0
     },
     {
       "source": "News search 5",
       "query": "(\"Central Bank of India\" OR \"UCO Bank\" OR \"Bank of Maharashtra\" OR \"Indian Overseas Bank\" OR \"Punjab & Sind Bank\" OR \"India Post Payments Bank\" OR \"Gramin Bank\") recruitment when:2d",
       "ok": true,
-      "fetched": 0,
+      "fetched": 2,
       "kept": 0
     },
     {
@@ -57,7 +57,7 @@
       "source": "News search 7",
       "query": "(\"Federal Bank\" OR \"South Indian Bank\" OR \"Karur Vysya Bank\" OR \"Karnataka Bank\" OR \"City Union Bank\" OR \"J&K Bank\" OR \"IDBI Bank\" OR \"Bandhan Bank\" OR \"RBL Bank\") recruitment when:2d",
       "ok": true,
-      "fetched": 4,
+      "fetched": 7,
       "kept": 0
     },
     {
@@ -68,7 +68,7 @@
       "kept": 0
     }
   ],
-  "alert_file": "/home/runner/work/AI/AI/bank-jobs-alert/out/alert-2026-12-10.html",
+  "alert_file": "/home/runner/work/AI/AI/bank-jobs-alert/out/alert-2026-12-11.html",
   "ai": {
     "ok": false,
     "model": "phi4-mini",

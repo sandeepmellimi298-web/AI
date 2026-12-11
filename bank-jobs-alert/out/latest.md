@@ -1,4 +1,4 @@
-# Bank Jobs Alert - Thursday, 10 December 2026
+# Bank Jobs Alert - Friday, 11 December 2026
 
 No new bank job notices in the last 36 hours.
 
