@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "finished": "2026-12-13T02:23:33+00:00",
+  "finished": "2026-12-13T16:14:01+00:00",
   "python": "3.14.4",
   "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "window_hours": 36.0,
@@ -17,7 +17,7 @@
       "source": "Hacker News",
       "ok": true,
       "optional": false,
-      "fetched": 11,
+      "fetched": 3,
       "kept": 3,
       "seconds": 0.5
     },
@@ -27,7 +27,7 @@
       "optional": false,
       "fetched": 70,
       "kept": 1,
-      "seconds": 15.0
+      "seconds": 12.9
     },
     {
       "source": "OpenAI",
@@ -43,7 +43,7 @@
       "optional": false,
       "fetched": 20,
       "kept": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "source": "Google DeepMind",
@@ -51,15 +51,16 @@
       "optional": false,
       "fetched": 100,
       "kept": 0,
-      "seconds": 0.0
+      "seconds": 0.2
     },
     {
       "source": "Microsoft AI news",
-      "ok": true,
+      "ok": false,
       "optional": false,
-      "fetched": 10,
+      "fetched": 0,
       "kept": 0,
-      "seconds": 0.1
+      "error": "HTTP 301 The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently",
+      "seconds": 0.3
     },
     {
       "source": "Mistral AI",
@@ -107,7 +108,7 @@
       "optional": false,
       "fetched": 47,
       "kept": 0,
-      "seconds": 0.1
+      "seconds": 0.3
     },
     {
       "source": "News: Logic Apps and AI",
@@ -129,7 +130,7 @@
       "source": "News: TIBCO, MuleSoft and AI",
       "ok": true,
       "optional": true,
-      "fetched": 15,
+      "fetched": 14,
       "kept": 1,
       "seconds": 0.3
     }
@@ -154,6 +155,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 25.1
+    "seconds": 17.5
   }
 }
