@@ -1,23 +1,23 @@
 {
   "version": "1.0",
-  "finished": "2026-12-14T02:23:29+00:00",
+  "finished": "2026-12-14T17:43:05+00:00",
   "python": "3.14.4",
   "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "window_hours": 84.0,
-  "total_items": 8,
+  "total_items": 11,
   "sections": {
-    "releases": 0,
-    "tools": 0,
+    "releases": 1,
+    "tools": 1,
     "community": 5,
     "code": 0,
-    "integration": 3
+    "integration": 4
   },
   "sources": [
     {
       "source": "Hacker News",
       "ok": true,
       "optional": false,
-      "fetched": 31,
+      "fetched": 20,
       "kept": 3,
       "seconds": 0.6
     },
@@ -26,16 +26,16 @@
       "ok": true,
       "optional": false,
       "fetched": 69,
-      "kept": 0,
-      "seconds": 12.8
+      "kept": 1,
+      "seconds": 14.1
     },
     {
       "source": "OpenAI",
       "ok": true,
       "optional": false,
-      "fetched": 1459,
-      "kept": 0,
-      "seconds": 0.1
+      "fetched": 1460,
+      "kept": 1,
+      "seconds": 0.2
     },
     {
       "source": "Google AI",
@@ -55,12 +55,11 @@
     },
     {
       "source": "Microsoft AI news",
-      "ok": false,
+      "ok": true,
       "optional": false,
-      "fetched": 0,
+      "fetched": 10,
       "kept": 0,
-      "error": "HTTP 301 The HTTP server returned a redirect error that would lead to an infinite loop. The last 30x error message was: Moved Permanently",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "source": "Mistral AI",
@@ -68,7 +67,7 @@
       "optional": false,
       "fetched": 99,
       "kept": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "source": "Hugging Face",
@@ -76,7 +75,7 @@
       "optional": false,
       "fetched": 937,
       "kept": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "source": "Anthropic news (community feed)",
@@ -92,7 +91,7 @@
       "optional": false,
       "fetched": 30,
       "kept": 2,
-      "seconds": 0.0
+      "seconds": 0.2
     },
     {
       "source": "Azure Integration Services blog",
@@ -108,13 +107,13 @@
       "optional": false,
       "fetched": 47,
       "kept": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "source": "News: Logic Apps and AI",
       "ok": true,
       "optional": true,
-      "fetched": 7,
+      "fetched": 8,
       "kept": 2,
       "seconds": 0.2
     },
@@ -122,15 +121,15 @@
       "source": "News: SAP Integration Suite and AI",
       "ok": true,
       "optional": true,
-      "fetched": 4,
-      "kept": 0,
+      "fetched": 5,
+      "kept": 1,
       "seconds": 0.2
     },
     {
       "source": "News: TIBCO, MuleSoft and AI",
       "ok": true,
       "optional": true,
-      "fetched": 14,
+      "fetched": 16,
       "kept": 1,
       "seconds": 0.3
     }
@@ -144,9 +143,9 @@
     "ok": true,
     "model": "phi4-mini",
     "ollama": "0.40.16",
-    "items": 8,
-    "picks": 4,
-    "sentences": 4,
+    "items": 11,
+    "picks": 5,
+    "sentences": 5,
     "by_meaning": true,
     "files": [
       "digest-2026-12-14.html",
@@ -155,6 +154,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 13.3
+    "seconds": 24.3
   }
 }
