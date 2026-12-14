@@ -1,6 +1,6 @@
-# Bank Jobs Alert - Sunday, 13 December 2026
+# Bank Jobs Alert - Monday, 14 December 2026
 
-1 new items from the last 36 hours. Items sent on earlier days are left out.
+No new bank job notices in the last 84 hours.
 
 ## Government banks
 
@@ -9,10 +9,6 @@ No new notices.
 ## Private banks
 
 No new notices.
-
-## Other banks
-
-- **Punjab Kisan Bank**: [Punjab Kisan Bank Opens Applications for 67 Jobs – Apply Now](https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVF0V3hvSWF6QVd3SXJkakxIdVdtV3FOYUFBLVhuZ0hNcFJOSDVGTjJYMUF6QUlBek9BQzFYUGE4M0JJMVhyNEpJZUtuN01RYm51eWNCel9uazRncXB1UkJxVEdCSFVlMUNVamRlLXl6WWMzMksydFh3ZXRSOG9wU3VXNG5XVnU2SWo4bmhR?oc=5) (67 posts, Bloom Pakistan, 12 Dec)
 
 ---
 
