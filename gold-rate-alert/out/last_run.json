@@ -1,6 +1,6 @@
 {
   "program": "Gold Rate Alert 1.1",
-  "finished": "2026-12-15T03:27:17+00:00",
+  "finished": "2026-12-15T07:40:38+00:00",
   "sources": [
     {
       "source": "official rates",
@@ -20,32 +20,32 @@
     }
   ],
   "total_items": 1,
-  "title": "Gold 22K: \u20b911,521 for 1 gram, \u25bc \u20b9134 (Tue 15 Dec, 9 AM)",
+  "title": "Gold 22K: \u20b911,521 for 1 gram, no new rate (Tue 15 Dec, 1:10 PM)",
   "latest_rate": "2026-12-14 PM",
-  "new_rate": true,
+  "new_rate": false,
   "rates_saved": 38,
   "price_1_gram": 11521,
   "estimate": {
-    "made": "2026-12-15T08:57:17+05:30",
-    "value": 115604,
-    "low": 113866,
-    "high": 117343,
-    "move_percent": 0.34,
+    "made": "2026-12-15T13:10:38+05:30",
+    "value": 115828,
+    "low": 114086,
+    "high": 117570,
+    "move_percent": 0.53,
     "spread_percent": 1.5,
     "spot_then": 3684.16,
-    "spot_now": 3696.64,
-    "target": "2026-12-15 AM",
+    "spot_now": 3703.8,
+    "target": "2026-12-15 PM",
     "actual": null
   },
   "forecast": {
-    "made": "2026-12-15T08:57:17+05:30",
+    "made": "2026-12-15T13:10:38+05:30",
     "target": "2026-12-22",
-    "trading_days": 5.3,
-    "middle": 115604,
-    "low": 109328,
-    "high": 122240,
+    "trading_days": 5.12,
+    "middle": 115828,
+    "low": 109643,
+    "high": 122362,
     "official": 115214,
-    "chance_lower": 0.469,
+    "chance_lower": 0.451,
     "level": 0.8,
     "move_now": 1.82,
     "move_normal": 1.02,
@@ -57,5 +57,7 @@
     "live_total": 12,
     "live_inside": 12
   },
-  "notes": []
+  "notes": [
+    "There is no new official rate today so far. IBJA gives no rate on public holidays."
+  ]
 }
