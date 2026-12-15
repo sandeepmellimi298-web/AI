@@ -1,24 +1,29 @@
-# Bank Jobs Alert - Tuesday, 15 December 2026
+# Bank Jobs Alert - Wednesday, 16 December 2026
 
-2 new items from the last 36 hours. Items sent on earlier days are left out.
+3 new items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Bank of Maharashtra Generalist Officer Recruitment 2026 – Apply Online for 500 Posts](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlJHN1lsNkR4M2NpX3IxZ0ZCZndCMUxobHJIQ05ZR0h1dkJ3b0JkeTZtX3FhWUxZRlY5LURDX3VRN0xxblJKQ1VCZlB6b2FtM0FDbjVWSmdEYTFsOVV0dU9RTF9zLTJJeURBSkt0Q3h5VnVRZ0tSYmM0MmxqV0tzS01BQnpMZ19XWWhHVi1JZS14dkVJUDZOeXJWNzE0eDREQXE4?oc=5): Bank of Maharashtra is hiring 500 generalist officers, apply online.
-2. [UCO Bank Recruitment 2026 – Apply Online for 2 AI/ML Advisor, Cyber Security Advisor Posts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOeV9fZmRTbkU3NTFwdGxWeFR1cnFGeVNNQ0RlZ0ItTHBwMWdUSDg1ZjZBM1lrN3J4NUxhMm5JNzNUWF9yZTVLcTJjVGY3YXh5Y25Edk5BT0l5VXYtR0thaGpaNVlXaVBIYkoyYjdEMkZGLW0xZmQ5ZjAxamluWndQT3ZIa2UxVW1kQWFGb1o5TWhoUDRNdU42aE12UGxOeWQwTGhPZXI0dWwxRm1v?oc=5): UCO Bank is hiring two AI/ML and Cyber Security Advisors, apply online.
+1. [Bank of Maharashtra Recruitment 2026-27 Notification Out for 500 Scale 2 Generalist Officer Posts](https://news.google.com/rss/articles/CBMie0FVX3lxTE1IMDV1TnJURWUtTTNjQ0g0NzJnbThRci1zZUdaSTdBTWRDZHUtaWVJdFRXREQza2RPeVd5eFZTOXYzc0liQXllTWE3a2FsWXgtZXN2eGQ2T2EzUURHRE1faVh2amZUMkdyQVh5UjRTTVY5eURoU1VsRmtjMA?oc=5): Bank of Maharashtra is hiring for 500 scale 2 Generalist Officer posts.
+2. [Sainik Sahakari Bank Recruitment 2026: 43 Junior Officer Vacancies](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUkZucF81STY4WkUzYzI4TDdTc2JTdTBvWHBuRnNtYTJqaVhpV3dYRGlXSkNybFc4RWcxcEdkQzRmbHRiTnFxM2wxZExJclZnX2VYNmd5Zy1iVkNUbDZjVzc5VGtaVVpTNXY0cU1RRS1vUFVBOTBVaXB1RE1UR19feVJSekVzQWpJZzBXUnRBRGNYYTFnU0VMbzgzWmgyVE5ST19Rb3dNZV9PWHQ2VW1EYzA4WHFvb2VLdThSbWZ2WFBaTDVNdGd2UjJ6bVh6SXQ2eVQtTkFvZlBCUQ?oc=5): Sainik Sahakari Bank hiring 43 Junior Officers through Sakshi Education.
+3. [Punjab and Sind Bank SO Recruitment 2026: Registration Closes Today, Apply Now](https://news.google.com/rss/articles/CBMic0FVX3lxTE9EMlM5T0U2d3NBalhRcFFsb1RTa21zYWdGUmc3VlQ5X01TQmZ3aFh3SmkyUXF1MGpuR29VT2NrenJZWHItQThidDlXMUN2SnRST1Rwdlp0OFJyck1FTGNpT1VRN2JpWXhiTWxXWUE0TDZPeDA?oc=5): Punjab & Sind Bank invites applications for its 2026 recruitment.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
 
 ## Government banks
 
-- **Bank of Maharashtra**: [Bank of Maharashtra Generalist Officer Recruitment 2026 – Apply Online for 500 Posts](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlJHN1lsNkR4M2NpX3IxZ0ZCZndCMUxobHJIQ05ZR0h1dkJ3b0JkeTZtX3FhWUxZRlY5LURDX3VRN0xxblJKQ1VCZlB6b2FtM0FDbjVWSmdEYTFsOVV0dU9RTF9zLTJJeURBSkt0Q3h5VnVRZ0tSYmM0MmxqV0tzS01BQnpMZ19XWWhHVi1JZS14dkVJUDZOeXJWNzE0eDREQXE4?oc=5) (500 posts, FreeJobAlert.Com, 15 Dec)
-- **UCO Bank**: [UCO Bank Recruitment 2026 – Apply Online for 2 AI/ML Advisor, Cyber Security Advisor Posts](https://news.google.com/rss/articles/CBMirAFBVV95cUxOeV9fZmRTbkU3NTFwdGxWeFR1cnFGeVNNQ0RlZ0ItTHBwMWdUSDg1ZjZBM1lrN3J4NUxhMm5JNzNUWF9yZTVLcTJjVGY3YXh5Y25Edk5BT0l5VXYtR0thaGpaNVlXaVBIYkoyYjdEMkZGLW0xZmQ5ZjAxamluWndQT3ZIa2UxVW1kQWFGb1o5TWhoUDRNdU42aE12UGxOeWQwTGhPZXI0dWwxRm1v?oc=5) (FreeJobAlert.Com, 15 Dec)
+- **Bank of Maharashtra**: [Bank of Maharashtra Recruitment 2026-27 Notification Out for 500 Scale 2 Generalist Officer Posts](https://news.google.com/rss/articles/CBMie0FVX3lxTE1IMDV1TnJURWUtTTNjQ0g0NzJnbThRci1zZUdaSTdBTWRDZHUtaWVJdFRXREQza2RPeVd5eFZTOXYzc0liQXllTWE3a2FsWXgtZXN2eGQ2T2EzUURHRE1faVh2amZUMkdyQVh5UjRTTVY5eURoU1VsRmtjMA?oc=5) (2 posts, Career Power, 15 Dec)
+- **Punjab & Sind Bank**: [Punjab and Sind Bank SO Recruitment 2026: Registration Closes Today, Apply Now](https://news.google.com/rss/articles/CBMic0FVX3lxTE9EMlM5T0U2d3NBalhRcFFsb1RTa21zYWdGUmc3VlQ5X01TQmZ3aFh3SmkyUXF1MGpuR29VT2NrenJZWHItQThidDlXMUN2SnRST1Rwdlp0OFJyck1FTGNpT1VRN2JpWXhiTWxXWUE0TDZPeDA?oc=5) (Bankersadda, 15 Dec)
 
 ## Private banks
 
 No new notices.
+
+## Other banks
+
+- **Sainik Sahakari Bank**: [Sainik Sahakari Bank Recruitment 2026: 43 Junior Officer Vacancies](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUkZucF81STY4WkUzYzI4TDdTc2JTdTBvWHBuRnNtYTJqaVhpV3dYRGlXSkNybFc4RWcxcEdkQzRmbHRiTnFxM2wxZExJclZnX2VYNmd5Zy1iVkNUbDZjVzc5VGtaVVpTNXY0cU1RRS1vUFVBOTBVaXB1RE1UR19feVJSekVzQWpJZzBXUnRBRGNYYTFnU0VMbzgzWmgyVE5ST19Rb3dNZV9PWHQ2VW1EYzA4WHFvb2VLdThSbWZ2WFBaTDVNdGd2UjJ6bVh6SXQ2eVQtTkFvZlBCUQ?oc=5) (43 posts, Sakshi Education, 15 Dec)
 
 ---
 
