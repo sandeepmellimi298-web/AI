@@ -1,59 +1,62 @@
-# AI Updates Digest - Monday, 14 December 2026
+# AI Updates Digest - Tuesday, 15 December 2026
 
-11 items from the last 84 hours. Items sent on earlier days are left out.
+12 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Your AI pilot works. Is your infrastructure ready for production?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQzNhdFd0T0hJZ3NJVUVqejh4ZWlwTGdSamZYNndTakVnX3FONFBIc1NmMTVUbHo2R3FQaXU5ZUZlbkxISjBRWGE5RGlsbGZQYUpubXRtLUhucUQ4WHZnS182U09Dd2tWRF8wZl95NzdUUFFQbTJCd3Bsc3pwVVREYzA2WlRQOTJ4cnR3bV9mNHF1Si1yeWkxaEtyalZQcFl4a3Rra2hCVQ?oc=5): Is the system ready to start working?
-2. [sai2fast/zword](https://github.com/sai2fast/zword): It's a tool that helps AI decompile binaries quickly.
-3. [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/): AI breaks HDCP encryption using keys from 303 monitors.
-4. [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/): Young viewers are losing interest in AI-made content.
-5. [Microsoft Global Outage Disrupts Azure, Outlook, Teams; 268 IndiGo Flights Affected](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZlE0anhXNk1zV0o3MGpFSEtBWGRLd1Q1bHlwNHdUTVBIYzV3RFlLNWRDMFVyMFFpT3E4Z2V5UTRkVjEzWmt6WldHamtHVmtNNDRRZGYyMlhZUl9lVWJ5X29fNU5FMWlIVjNEVWUwRnAxdVVFaHhNUXJDWTFMMXBLUzY0Z0RBSjhWclltbmtHMDhsMVlER3BIS3Y4SnlFRVBrRzB6MlVRbjZUMWJJbjFYUDZCV1E3V3NRZ1lHeUNVWXI?oc=5): Microsoft outage affects Azure, Outlook, Teams; 268 IndiGo flights disrupted.
+1. [UnderleveledBuilder/awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills): New GitHub code for improving short drama writing skills.
+2. [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747): A user asks how others cope with anxiety caused by artificial intelligence.
+3. [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer): Dean Ball looks at whether insurance can help manage risks with AI in labs.
+4. [Keep your agents close. Keep your data closer.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQU00yekxJU1VKQ1FzN2ttcFFOam1fUDQ0TDJaSVhzbl91VEdpY21jX2VoUk5DVjZvSXRHM1VwQXVwSGVwVm41RkRudlU3SVNybEY5bjVTYW9pa2tmWDBObExQN1pPcHNIazVWeTM3RXBYMGpka3dUZjNLR2xfVGNaNEVYbjZKSGdoY3Z4THBB?oc=5): The article advises keeping business contacts and data nearby.
+5. [Manic Monday: Microsoft Azure global outage forces IndiGo to cancel flights](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRDMwSERqQkhNUXNoaDUxZ2gxM2ZSVWx4U21aWnV4aWVWOHNRSTNScHhzdEFfeUpfVkdqeUlqVnlRZTNfTFFyalFqQ0xhcG8za0xPWFlhYlQ5MlVudW52ZVN6Ul9HX1NFMUl3YUJGcjAwLS02RUIybGR2RlFtTWEyclB5REhIaEZDWDd1LXBUT2QzbXdSbXpud2xfc0ZOVU1NZnV6TGZOV1ptSUo2a3J0V2Jn?oc=5): Microsoft's Azure outage causes IndiGo to cancel flights.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
 
 ## In 30 seconds
-- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
-- [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)
-- [sai2fast/zword](https://github.com/sai2fast/zword)
+- [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)
+- [Meet Skydive](https://openai.com/index/meet-skydive)
+- [UnderleveledBuilder/awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills)
 
 ## Releases
-- **[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)**  
-  OpenAI | 15 Dec
-  Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.
+- **[Meet Skydive](https://openai.com/index/meet-skydive)**  
+  OpenAI | 14 Dec
+  Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+- **[Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference)**  
+  Hugging Face | 15 Dec
+- **[Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)**  
+  OpenAI | 14 Dec
+  Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
 
 ## Trending AI tools
-- **[sai2fast/zword](https://github.com/sai2fast/zword)**  
-  GitHub (new and rising) | 2.9K stars | about 395 stars a day | Rust | Apache-2.0 | created 7 Dec
-  The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
-
-## What users are saying
-- **[DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)**  
-  Hacker News | 1238 points | 572 comments | 14 Dec
-- **[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)**  
-  Simon Willison | 14 Dec
-- **[Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)**  
-  Hacker News | 557 points | 737 comments | 14 Dec
-- **[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)**  
-  Simon Willison | 14 Dec
-  It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent...
-- **[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)**  
-  Hacker News | 684 points | 230 comments | 13 Dec
-
-## Reusable code
 Nothing notable in this period.
 
+## What users are saying
+- **[Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747)**  
+  Hacker News | 537 points | 656 comments | 14 Dec
+- **[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/)**  
+  Simon Willison | 15 Dec
+- **[Gemini Agent](https://gemini.google/overview/agent/)**  
+  Hacker News | 419 points | 209 comments | 14 Dec
+- **[Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/)**  
+  Simon Willison | 15 Dec
+  AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable...
+- **[DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214)**  
+  Hacker News | 168 points | 61 comments | 14 Dec
+
+## Reusable code
+- **[UnderleveledBuilder/awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills)**  
+  GitHub (new reusable code) | 3.5K stars | about 55 stars a day | HTML | CC0-1.0 | created 14 Oct
+  AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama /...
+
 ## AI for integration
-- **[Azure Outage Update: Microsoft Says Services Restored, Cause Still Under Review](https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXZXRV9QdVR0VjR5aTFQY2I0T1VpeEZlZ1RTU1hSQUdJZTRnUGZQb2tXQkQwTU05b1VaV1ZaZ3JCV0hmZUx5T2txb0x3dlh2d1ROOXBLZVk5RVNYb1RpU1B2Z0xfQzVtUUxpN1paY1dHSTJDUE1iUkM0TDE2Q3Y4NnhPY2dLSi1jdy1JYU1hY1I3WVNuams4dy1PSW9ha0w0UGZJZnk1VmZFU01HWk5xejdB?oc=5)**  
-  Around Prague | 14 Dec
-- **[RAK Ceramics goes live on RISE with SAP, marking a major ERP milestone](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ1FianVNUEkxVG5kemlBaVMwMWtYQmUxRUVYSVdzUnN4TGVIUUpYNXpiTlk5S21mMG5tdzNyWW02OGlvc1d5b25kTDR4c1o3czBXRkhDckpKSEFFNTgzeXZNdHhJZkZ2UWxQdzNySmlQYXFhNHRXS1FnYk43U0dHZmFpc2UwY1hYaGNmMTJVanJIaDBPZndRV3lGSmk5bk9yQ1A5X2VQOA?oc=5)**  
-  SAP News Center | 14 Dec
-- **[Your AI pilot works. Is your infrastructure ready for production?](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQzNhdFd0T0hJZ3NJVUVqejh4ZWlwTGdSamZYNndTakVnX3FONFBIc1NmMTVUbHo2R3FQaXU5ZUZlbkxISjBRWGE5RGlsbGZQYUpubXRtLUhucUQ4WHZnS182U09Dd2tWRF8wZl95NzdUUFFQbTJCd3Bsc3pwVVREYzA2WlRQOTJ4cnR3bV9mNHF1Si1yeWkxaEtyalZQcFl4a3Rra2hCVQ?oc=5)**  
+- **[Silent Push Brings Future-Attack Indicators into Microsoft Sentinel · cyber.hendryadrian.com](https://news.google.com/rss/articles/CBMiO0FVX3lxTFB2ZjVNVGNjUHptaVNwam1NbktRdzF4dkliT2s3M05lVloyajI4cWZFRUNyS1U4NVQtdFJr?oc=5)**  
+  Howl.Link | 15 Dec
+- **[Keep your agents close. Keep your data closer.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQU00yekxJU1VKQ1FzN2ttcFFOam1fUDQ0TDJaSVhzbl91VEdpY21jX2VoUk5DVjZvSXRHM1VwQXVwSGVwVm41RkRudlU3SVNybEY5bjVTYW9pa2tmWDBObExQN1pPcHNIazVWeTM3RXBYMGpka3dUZjNLR2xfVGNaNEVYbjZKSGdoY3Z4THBB?oc=5)**  
   CIO | 14 Dec
-- **[Microsoft Global Outage Disrupts Azure, Outlook, Teams; 268 IndiGo Flights Affected](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZlE0anhXNk1zV0o3MGpFSEtBWGRLd1Q1bHlwNHdUTVBIYzV3RFlLNWRDMFVyMFFpT3E4Z2V5UTRkVjEzWmt6WldHamtHVmtNNDRRZGYyMlhZUl9lVWJ5X29fNU5FMWlIVjNEVWUwRnAxdVVFaHhNUXJDWTFMMXBLUzY0Z0RBSjhWclltbmtHMDhsMVlER3BIS3Y4SnlFRVBrRzB6MlVRbjZUMWJJbjFYUDZCV1E3V3NRZ1lHeUNVWXI?oc=5)**  
-  Sakshi Post | 14 Dec
+- **[Manic Monday: Microsoft Azure global outage forces IndiGo to cancel flights](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRDMwSERqQkhNUXNoaDUxZ2gxM2ZSVWx4U21aWnV4aWVWOHNRSTNScHhzdEFfeUpfVkdqeUlqVnlRZTNfTFFyalFqQ0xhcG8za0xPWFlhYlQ5MlVudW52ZVN6Ul9HX1NFMUl3YUJGcjAwLS02RUIybGR2RlFtTWEyclB5REhIaEZDWDd1LXBUT2QzbXdSbXpud2xfc0ZOVU1NZnV6TGZOV1ptSUo2a3J0V2Jn?oc=5)**  
+  The South First | 14 Dec
 
 Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Trending does not mean trusted: read a repository before you run its code.
