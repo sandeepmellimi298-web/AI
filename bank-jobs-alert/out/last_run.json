@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "finished": "2026-12-15T22:01:43+00:00",
+  "finished": "2026-12-16T02:37:40+00:00",
   "python": "3.14.4",
-  "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "system": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
   "window_hours": 36.0,
   "total_items": 3,
   "groups": {
@@ -29,7 +29,7 @@
       "source": "News search 3",
       "query": "(SBI OR IBPS OR RBI OR NABARD OR SIDBI) recruitment notification when:2d",
       "ok": true,
-      "fetched": 51,
+      "fetched": 50,
       "kept": 0
     },
     {
@@ -43,14 +43,14 @@
       "source": "News search 5",
       "query": "(\"Central Bank of India\" OR \"UCO Bank\" OR \"Bank of Maharashtra\" OR \"Indian Overseas Bank\" OR \"Punjab & Sind Bank\" OR \"India Post Payments Bank\" OR \"Gramin Bank\") recruitment when:2d",
       "ok": true,
-      "fetched": 33,
+      "fetched": 29,
       "kept": 0
     },
     {
       "source": "News search 6",
       "query": "(\"HDFC Bank\" OR \"ICICI Bank\" OR \"Axis Bank\" OR \"Kotak Mahindra Bank\" OR \"IndusInd Bank\" OR \"IDFC FIRST Bank\" OR \"Yes Bank\") (recruitment OR hiring OR hire) when:2d",
       "ok": true,
-      "fetched": 12,
+      "fetched": 13,
       "kept": 0
     },
     {
@@ -84,6 +84,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 18.5
+    "seconds": 14.9
   }
 }
