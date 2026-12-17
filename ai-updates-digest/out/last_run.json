@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "finished": "2026-12-17T02:23:38+00:00",
+  "finished": "2026-12-17T08:37:06+00:00",
   "python": "3.14.4",
-  "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+  "system": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "window_hours": 36.0,
   "total_items": 18,
   "sections": {
@@ -17,9 +17,9 @@
       "source": "Hacker News",
       "ok": true,
       "optional": false,
-      "fetched": 27,
+      "fetched": 23,
       "kept": 5,
-      "seconds": 0.7
+      "seconds": 0.6
     },
     {
       "source": "GitHub",
@@ -27,7 +27,7 @@
       "optional": false,
       "fetched": 66,
       "kept": 1,
-      "seconds": 13.7
+      "seconds": 14.1
     },
     {
       "source": "OpenAI",
@@ -42,16 +42,16 @@
       "ok": true,
       "optional": false,
       "fetched": 20,
-      "kept": 1,
-      "seconds": 0.3
+      "kept": 0,
+      "seconds": 0.2
     },
     {
       "source": "Google DeepMind",
       "ok": true,
       "optional": false,
       "fetched": 100,
-      "kept": 1,
-      "seconds": 0.7
+      "kept": 2,
+      "seconds": 0.2
     },
     {
       "source": "Microsoft AI news",
@@ -99,7 +99,7 @@
       "optional": false,
       "fetched": 20,
       "kept": 1,
-      "seconds": 0.7
+      "seconds": 0.1
     },
     {
       "source": "Azure updates",
@@ -107,7 +107,7 @@
       "optional": false,
       "fetched": 47,
       "kept": 0,
-      "seconds": 0.4
+      "seconds": 0.2
     },
     {
       "source": "News: Logic Apps and AI",
@@ -154,6 +154,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 19.4
+    "seconds": 21.9
   }
 }
