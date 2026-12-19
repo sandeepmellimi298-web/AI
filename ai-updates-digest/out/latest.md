@@ -1,77 +1,77 @@
-# AI Updates Digest - Friday, 18 December 2026
+# AI Updates Digest - Saturday, 19 December 2026
 
-17 items from the last 36 hours. Items sent on earlier days are left out.
+18 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Scaling AI agents for the enterprise](https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUd2ZVlNTW0xb2JPZ1F6Q3hMYk5KSXdoREE0NFFXY0JBX0h6SkhTLV9MZ1ZSYzVPS1NmZF96U3NReGhTSnJzMkxlYzBLempRQjJmeTRRakEyZWJoOEVjUUVIbURQckFKQ1FLQ0pPbzk1N2NBZzBCZTFnWWZZX2RxZWNFaw?oc=5): The article discusses improving AI agents for businesses.
-2. [Azure-Samples/microsoft-foundry-baseline](https://github.com/Azure-Samples/microsoft-foundry-baseline): This is a GitHub repository with a Microsoft Foundry chat baseline architecture example for learning.
-3. [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted): PerfectTed leverages AI to boost creativity, automate tasks, and grow a matcha brand.
-4. [Try the new Google Finance app on iOS for real-time market data and instant insights.](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/): Try the new Google Finance app on iOS for real-time market data and instant insights.
-5. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall): Freefall is an open-source macOS voice and screen agent for AI models.
+1. [SAP AI Agents: Joule Studio case studies](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RMFhuRWpVam9JdE9mTHZLYlRGUjZ0Q1MyZEQ3eHNEd2FiSTNJZ2k2ckxnX0lwaHhudUh5WDRxSDhmWnRnam1QMzZNUVg?oc=5): SAP AI Agents: Joule Studio case studies show how companies use AI to improve processes.
+2. [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research): OpenAI tracks how often humans spot decisions made by AI in experiments.
+3. [Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](https://www.impulselabs.ai/): A machine learning engineer agent outperformed OpenAI's benchmark.
+4. [O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering): A guide on how to create and test software that can write code based on instructions.
+5. [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/): Google shows pictures of future robots and AI from 2026 research.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
 
 ## In 30 seconds
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
-- [Global post-election report](https://openai.com/index/global-post-election-report)
-- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
+- [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)
 
 ## Releases
-- **[Global post-election report](https://openai.com/index/global-post-election-report)**  
-  OpenAI | 17 Dec
-  OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
-- **[Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)**  
-  Google AI | 17 Dec
-  EmbeddingGemma for Biomedicine
-- **[Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)**  
+- **[Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)**  
+  OpenAI | 18 Dec
+  OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
+- **[Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)**  
+  Google AI | 18 Dec
+  Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
+- **[The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)**  
   Hugging Face | 18 Dec
-- **[PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)**  
-  OpenAI | 17 Dec
-  Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
-- **[Try the new Google Finance app on iOS for real-time market data and instant insights.](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)**  
-  Google AI | 17 Dec
-  The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.
+- **[How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)**  
+  OpenAI | 18 Dec
+  Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
+- **[Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)**  
+  Hugging Face | 18 Dec
 
 ## Trending AI tools
-- **[Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)**  
-  Hacker News | 64 points | 10 comments | 18 Dec
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)**  
-  GitHub (new and rising) | 27.7K stars | about 8.3K stars a day | Python | MIT | created 15 Dec
-  The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- **[nexu-io/opentv](https://github.com/nexu-io/opentv)**  
-  GitHub (new and rising) | 1.3K stars | about 341 stars a day | TypeScript | Apache-2.0 | created 14 Dec
-  🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex...
+- **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)**  
+  Hacker News | 214 points | 76 comments | 19 Dec
+- **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)**  
+  GitHub (new and rising) | 2.6K stars | about 208 stars a day | Rust | MIT | created 6 Dec
+  Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
+- **[Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](https://www.impulselabs.ai/)**  
+  Hacker News | 31 points | 3 comments | 17 Dec
+- **[O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering)**  
+  GitHub (new and rising) | 1.0K stars | about 124 stars a day | Python | Apache-2.0 | created 11 Dec
+  A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code...
+- **[danielwh2/ply2d](https://github.com/danielwh2/ply2d)**  
+  GitHub (new and rising) | 2.8K stars | about 98 stars a day | TypeScript | MIT | created 20 Nov
+  ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.
 
 ## What users are saying
-- **[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)**  
-  Hacker News | 1303 points | 331 comments | 18 Dec
-- **[Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/)**  
-  Simon Willison | 18 Dec
-  Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively...
-- **[Claude Conjectures](https://www.anthropic.com/conjectures)**  
-  Hacker News | 573 points | 340 comments | 17 Dec
-- **[llm-openai-via-codex 0.1a1](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/)**  
-  Simon Willison | 18 Dec
-  Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to...
-- **[Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/)**  
-  Hacker News | 320 points | 345 comments | 17 Dec
+- **[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)**  
+  Hacker News | 624 points | 496 comments | 18 Dec
+- **[Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)**  
+  Simon Willison | 19 Dec
+- **[Anthropic's Rattle Language](https://github.com/anthropics/rattle)**  
+  Hacker News | 584 points | 363 comments | 18 Dec
+- **[datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)**  
+  Simon Willison | 19 Dec
+  Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video. Tags: datasette
+- **[Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)**  
+  Hacker News | 490 points | 176 comments | 18 Dec
 
 ## Reusable code
-- **[pinecone-io/examples](https://github.com/pinecone-io/examples)**  
-  GitHub (popular templates) | 3.0K stars | Jupyter Notebook | MIT
-  Jupyter Notebooks to help you get hands-on with Pinecone vector databases
+Nothing notable in this period.
 
 ## AI for integration
-- **[Cybersecurity jobs available right now: December 15, 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxQdG81VDdvbnFLYkhjT19jU2NzOFFvcXVIYk1qbFNLbkVMM3ZJQzNrV0gwaFJubmFyLWNiU2E5S0FqLTRWRkc0WmN5SnBkTF9CYVYxQ3M0NWhqNkFYczEydUloQVZnNEx5WEpYNTZhN3RZRFdrQWI1ZWRIdlduajFDY1RnaEtfUHQyV0ZxMFJTNWhHRlpTNmtmRFNMVk9YRVJB?oc=5)**  
-  Help Net Security | 15 Dec
-- **[Scaling AI agents for the enterprise](https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUd2ZVlNTW0xb2JPZ1F6Q3hMYk5KSXdoREE0NFFXY0JBX0h6SkhTLV9MZ1ZSYzVPS1NmZF96U3NReGhTSnJzMkxlYzBLempRQjJmeTRRakEyZWJoOEVjUUVIbURQckFKQ1FLQ0pPbzk1N2NBZzBCZTFnWWZZX2RxZWNFaw?oc=5)**  
-  CIO | 18 Dec
-- **[Azure-Samples/microsoft-foundry-baseline](https://github.com/Azure-Samples/microsoft-foundry-baseline)**  
-  GitHub (Azure AI samples) | 212 stars | Bicep | MIT
-  This repo contains the reference implementation for the Microsoft Foundry chat baseline reference architecture on Microsoft Learn.
+- **[Speed or Transparency? TxFlow, DefiLlama and ETHGlobal on the Trust Stack of Onchain Finance](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUjlfSk13akpyMzNuQUZfLVNsSWNrMjFFM1ZmZXNORl9lb2RtcnFjMDlYODR5SGdnWFpTdFV0TzRVWjNZZmJxVHlNTGFpRUo1OXRvYVNIcHRxZGdDcVZrdUJpM0RwaFJpMWRTQVQxbmpXaXp6QmM2ZFh2Z0RfZ2NwVmsyb0Q?oc=5)**  
+  BeInCrypto | 15 Dec
+- **[SAP AI Agents: Joule Studio case studies](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RMFhuRWpVam9JdE9mTHZLYlRGUjZ0Q1MyZEQ3eHNEd2FiSTNJZ2k2ckxnX0lwaHhudUh5WDRxSDhmWnRnam1QMzZNUVg?oc=5)**  
+  AIMultiple | 14 Dec
+- **[In-Depth Analysis of the Integration Platform as a Service…](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BbF9RbWZRQlBrRnc3V3JONno3Z1NkTmNCWDZyclhiUHlNSklmQjM1UFBCS09JbF96aU1nVDViU3JYSG9DNWgteFFaV2NmUTI4NWd3?oc=5)**  
+  Longbridge | 18 Dec
 
 Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Trending does not mean trusted: read a repository before you run its code.
