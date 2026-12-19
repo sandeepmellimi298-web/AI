@@ -1,15 +1,15 @@
 # AI Updates Digest - Saturday, 19 December 2026
 
-18 items from the last 36 hours. Items sent on earlier days are left out.
+16 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [SAP AI Agents: Joule Studio case studies](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RMFhuRWpVam9JdE9mTHZLYlRGUjZ0Q1MyZEQ3eHNEd2FiSTNJZ2k2ckxnX0lwaHhudUh5WDRxSDhmWnRnam1QMzZNUVg?oc=5): SAP AI Agents: Joule Studio case studies show how companies use AI to improve processes.
-2. [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research): OpenAI tracks how often humans spot decisions made by AI in experiments.
-3. [Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](https://www.impulselabs.ai/): A machine learning engineer agent outperformed OpenAI's benchmark.
-4. [O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering): A guide on how to create and test software that can write code based on instructions.
-5. [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/): Google shows pictures of future robots and AI from 2026 research.
+1. [SAP AI Agents: Joule Studio case studies](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RMFhuRWpVam9JdE9mTHZLYlRGUjZ0Q1MyZEQ3eHNEd2FiSTNJZ2k2ckxnX0lwaHhudUh5WDRxSDhmWnRnam1QMzZNUVg?oc=5): SAP AI Agents: Joule Studio case studies showcase real-world applications.
+2. [Governing AI agents comes down to these three questions](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHQ3SXJFRXo1emFHNV9XS0FLalRkN09veldqcEFOWjNwUVc2R1pFREMxX1ZQNmJSa3FGQkVhR3FJQmprdGFBc1ZCMkdvdkg2aUVsMlNPc2FidWQ1djVUQ0ZUbXppRTlsVllUQnNJaFdfZl9OM19LR1BFX1hLeGhwTDVjdUtleWRKYTcxX0RjTUttd2pQLXp6djVnZ3c?oc=5): Governing AI agents depends on three key questions.
+3. [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research): OpenAI tracks how often humans spot decisions made by AI in experiments.
+4. [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research): News about improving security for AI research.
+5. [O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering): A guide for creating and managing software agents with instructions and code.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
@@ -31,19 +31,15 @@
 - **[How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)**  
   OpenAI | 18 Dec
   Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
-- **[Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)**  
-  Hugging Face | 18 Dec
 
 ## Trending AI tools
 - **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp)**  
-  Hacker News | 214 points | 76 comments | 19 Dec
+  Hacker News | 289 points | 86 comments | 19 Dec
 - **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)**  
-  GitHub (new and rising) | 2.6K stars | about 208 stars a day | Rust | MIT | created 6 Dec
+  GitHub (new and rising) | 2.7K stars | about 205 stars a day | Rust | MIT | created 6 Dec
   Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
-- **[Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](https://www.impulselabs.ai/)**  
-  Hacker News | 31 points | 3 comments | 17 Dec
 - **[O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering)**  
-  GitHub (new and rising) | 1.0K stars | about 124 stars a day | Python | Apache-2.0 | created 11 Dec
+  GitHub (new and rising) | 1.0K stars | about 122 stars a day | Python | Apache-2.0 | created 11 Dec
   A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code...
 - **[danielwh2/ply2d](https://github.com/danielwh2/ply2d)**  
   GitHub (new and rising) | 2.8K stars | about 98 stars a day | TypeScript | MIT | created 20 Nov
@@ -51,16 +47,16 @@
 
 ## What users are saying
 - **[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)**  
-  Hacker News | 624 points | 496 comments | 18 Dec
+  Hacker News | 674 points | 552 comments | 18 Dec
 - **[Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)**  
   Simon Willison | 19 Dec
 - **[Anthropic's Rattle Language](https://github.com/anthropics/rattle)**  
-  Hacker News | 584 points | 363 comments | 18 Dec
+  Hacker News | 642 points | 375 comments | 18 Dec
 - **[datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)**  
   Simon Willison | 19 Dec
   Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video. Tags: datasette
-- **[Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)**  
-  Hacker News | 490 points | 176 comments | 18 Dec
+- **[Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)**  
+  Hacker News | 469 points | 468 comments | 19 Dec
 
 ## Reusable code
 Nothing notable in this period.
@@ -70,8 +66,8 @@ Nothing notable in this period.
   BeInCrypto | 15 Dec
 - **[SAP AI Agents: Joule Studio case studies](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RMFhuRWpVam9JdE9mTHZLYlRGUjZ0Q1MyZEQ3eHNEd2FiSTNJZ2k2ckxnX0lwaHhudUh5WDRxSDhmWnRnam1QMzZNUVg?oc=5)**  
   AIMultiple | 14 Dec
-- **[In-Depth Analysis of the Integration Platform as a Service…](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BbF9RbWZRQlBrRnc3V3JONno3Z1NkTmNCWDZyclhiUHlNSklmQjM1UFBCS09JbF96aU1nVDViU3JYSG9DNWgteFFaV2NmUTI4NWd3?oc=5)**  
-  Longbridge | 18 Dec
+- **[Governing AI agents comes down to these three questions](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZHQ3SXJFRXo1emFHNV9XS0FLalRkN09veldqcEFOWjNwUVc2R1pFREMxX1ZQNmJSa3FGQkVhR3FJQmprdGFBc1ZCMkdvdkg2aUVsMlNPc2FidWQ1djVUQ0ZUbXppRTlsVllUQnNJaFdfZl9OM19LR1BFX1hLeGhwTDVjdUtleWRKYTcxX0RjTUttd2pQLXp6djVnZ3c?oc=5)**  
+  CIO | 18 Dec
 
 Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Trending does not mean trusted: read a repository before you run its code.
