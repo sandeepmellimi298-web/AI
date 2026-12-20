@@ -5,10 +5,10 @@
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Bridge the data decision gap to power long-term AI growth](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEN0MUFIaHdEVjR3M19FdF9Mb1BxSzQxU09lZm41ZUhTTXlVQ2dKal9WSHF4UzlGcDBkdVJxbWFpYXdqX1k5Z0h3cDd1NFpoMzFCcDNiQnNvMlhRdkxjWWQzeU5VRXljanR1b3B4ZWRJb0JYUnNBdW53QnBXTm9KR205TTdyaUkzS2ZobkJwejE5SE0?oc=5): Help AI grow by making better decisions with data.
-2. [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/): Maciej Cegłowski talks about differences between people who use AI coding tools and those who don't.
-3. [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/): Show HN: Hacker News features machine learning news and discussions.
-4. [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/): Datasette.io uses Datasette for its structure and features.
+1. [Bridge the data decision gap to power long-term AI growth](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcEN0MUFIaHdEVjR3M19FdF9Mb1BxSzQxU09lZm41ZUhTTXlVQ2dKal9WSHF4UzlGcDBkdVJxbWFpYXdqX1k5Z0h3cDd1NFpoMzFCcDNiQnNvMlhRdkxjWWQzeU5VRXljanR1b3B4ZWRJb0JYUnNBdW53QnBXTm9KR205TTdyaUkzS2ZobkJwejE5SE0?oc=5): The article discusses bridging the gap between data and AI decisions to boost long-term AI growth.
+2. [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/): Maciej Cegłowski said there's a big difference between people who use AI coding tools and those who don't.
+3. [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/): Show HN: Hacker News for machine learning related content
+4. [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/): Datasette.io and its Advent Day 19 calendar are extensions of the Datasette platform.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
@@ -27,16 +27,16 @@ Nothing notable in this period.
 
 ## What users are saying
 - **[Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)**  
-  Hacker News | 2055 points | 723 comments | 19 Dec
+  Hacker News | 2362 points | 800 comments | 19 Dec
 - **[How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/)**  
   Simon Willison | 20 Dec
 - **[MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)**  
-  Hacker News | 1700 points | 410 comments | 19 Dec
+  Hacker News | 1872 points | 443 comments | 19 Dec
 - **[Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)**  
   Simon Willison | 20 Dec
   There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged...
-- **[Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)**  
-  Hacker News | 564 points | 148 comments | 19 Dec
+- **[Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)**  
+  Hacker News | 724 points | 333 comments | 20 Dec
 
 ## Reusable code
 Nothing notable in this period.
