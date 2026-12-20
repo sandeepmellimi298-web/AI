@@ -1,12 +1,12 @@
 {
   "version": "1.0",
-  "finished": "2026-12-20T02:37:48+00:00",
+  "finished": "2026-12-20T08:40:18+00:00",
   "python": "3.14.4",
   "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
   "window_hours": 36.0,
-  "total_items": 2,
+  "total_items": 3,
   "groups": {
-    "government": 1,
+    "government": 2,
     "private": 0,
     "other": 1
   },
@@ -15,7 +15,7 @@
       "source": "News search 1",
       "query": "bank recruitment 2026 notification apply online when:2d",
       "ok": true,
-      "fetched": 78,
+      "fetched": 63,
       "kept": 2
     },
     {
@@ -29,28 +29,28 @@
       "source": "News search 3",
       "query": "(SBI OR IBPS OR RBI OR NABARD OR SIDBI) recruitment notification when:2d",
       "ok": true,
-      "fetched": 50,
+      "fetched": 44,
       "kept": 0
     },
     {
       "source": "News search 4",
       "query": "(\"Bank of Baroda\" OR \"Punjab National Bank\" OR \"Canara Bank\" OR \"Union Bank of India\" OR \"Indian Bank\" OR \"Bank of India\") recruitment when:2d",
       "ok": true,
-      "fetched": 17,
+      "fetched": 13,
       "kept": 0
     },
     {
       "source": "News search 5",
       "query": "(\"Central Bank of India\" OR \"UCO Bank\" OR \"Bank of Maharashtra\" OR \"Indian Overseas Bank\" OR \"Punjab & Sind Bank\" OR \"India Post Payments Bank\" OR \"Gramin Bank\") recruitment when:2d",
       "ok": true,
-      "fetched": 16,
-      "kept": 0
+      "fetched": 15,
+      "kept": 1
     },
     {
       "source": "News search 6",
       "query": "(\"HDFC Bank\" OR \"ICICI Bank\" OR \"Axis Bank\" OR \"Kotak Mahindra Bank\" OR \"IndusInd Bank\" OR \"IDFC FIRST Bank\" OR \"Yes Bank\") (recruitment OR hiring OR hire) when:2d",
       "ok": true,
-      "fetched": 21,
+      "fetched": 15,
       "kept": 0
     },
     {
@@ -73,9 +73,9 @@
     "ok": true,
     "model": "phi4-mini",
     "ollama": "0.40.16",
-    "items": 2,
-    "picks": 2,
-    "sentences": 2,
+    "items": 3,
+    "picks": 3,
+    "sentences": 3,
     "by_meaning": true,
     "files": [
       "alert-2026-12-20.html",
@@ -84,6 +84,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 14.5
+    "seconds": 18.7
   }
 }

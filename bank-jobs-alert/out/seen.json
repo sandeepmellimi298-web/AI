@@ -1,7 +1,7 @@
 {
  "banks": {
   "bank of baroda": "2026-12-14",
-  "bank of maharashtra": "2026-12-16",
+  "bank of maharashtra": "2026-12-20",
   "capitec bank": "2026-12-08",
   "central bank of india": "2026-11-26",
   "exim bank": "2026-12-12",
@@ -36,6 +36,7 @@
   "bank of baroda|notice": "2026-11-25",
   "bank of maharashtra|2": "2026-12-16",
   "bank of maharashtra|500": "2026-12-15",
+  "bank of maharashtra|7721": "2026-12-20",
   "capitec bank|notice": "2026-12-08",
   "central bank of india|clerk": "2026-11-26",
   "exim bank|10": "2026-12-12",
