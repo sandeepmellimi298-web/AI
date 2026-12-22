@@ -8,7 +8,7 @@ No new notices.
 
 ## Private banks
 
-- **IDBI Bank**: [IDBI Bank Internal Ombudsman, designated as Chief Customer Service Officer Recruitment 2026 – Apply Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxNV2RERmtZZUVKTkJnMGtEdzVxSUgtYkQtUHJaWXdwRHZ4Wk1Oa2FReFREM0tTM3p3SHcydEJIeUpKVndWVFZrbExxVnlNMHJuTkRlaEs0LW9EWXlCTlkxR3F3Mk9mcnlMT3dOaTVieVhraFkwbTVNR0lQbjJUSWNmZGo4bzVtbVRkZlRQUlFlcGpqakdFZzFWN0kzMUFuMVB0QU5OQl8wd2ZNLWlqQkhra0NWejE?oc=5) (FreeJobAlert.Com, 22 Dec)
+- **IDBI Bank**: [IDBI Bank Internal Ombudsman Recruitment 2026 – Apply Online](https://news.google.com/rss/articles/CBMitAFBVV95cUxNV2RERmtZZUVKTkJnMGtEdzVxSUgtYkQtUHJaWXdwRHZ4Wk1Oa2FReFREM0tTM3p3SHcydEJIeUpKVndWVFZrbExxVnlNMHJuTkRlaEs0LW9EWXlCTlkxR3F3Mk9mcnlMT3dOaTVieVhraFkwbTVNR0lQbjJUSWNmZGo4bzVtbVRkZlRQUlFlcGpqakdFZzFWN0kzMUFuMVB0QU5OQl8wd2ZNLWlqQkhra0NWejE?oc=5) (FreeJobAlert.Com, 22 Dec)
 
 ---
 
