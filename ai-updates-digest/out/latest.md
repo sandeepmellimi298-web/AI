@@ -1,77 +1,77 @@
-# AI Updates Digest - Monday, 21 December 2026
+# AI Updates Digest - Tuesday, 22 December 2026
 
-16 items from the last 84 hours. Items sent on earlier days are left out.
+17 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh): A guide with resources for learning AI from basics to multi-agent systems in Chinese, English, and simplified Chinese.
-2. [Azure/logicapps](https://github.com/Azure/logicapps): GitHub page for Azure Logic Apps labs, samples, and tools.
-3. [janestreet/agent_skills](https://github.com/janestreet/agent_skills): New reusable code for agent skills.
-4. [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors): Abundance Wealth Counselors uses AI to help with paperwork, create tools, and spot problems early.
-5. [chen9965/shift](https://github.com/chen9965/shift): A tool for testing code changes in parallel using Git.
+1. [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX): Azure/LogicAppsUX is a GitHub repository for the user experience of Azure Logic Apps.
+2. [e2b-dev/fragments](https://github.com/e2b-dev/fragments): A Next.js template for AI-generated apps by E2B.
+3. [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html): A GitHub project for an AI agent that answers questions with readable one-page HTML.
+4. [Why enterprise AI can’t scale without connecting the front and back office](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlpCNnFMbFFQOVVtQ2Excmc4blhLNFJCQmRoSHZNRnVYbkZ2UmJFTVRKcU5Sd0d5VktWS2I4b0wtWkJ2dTVuY0RRTDBIMk9JQm5GM3UzM0ZwQmtsRXRoQXFzT2dTWUlReGxyOWhBZGx3bkF4UlhDZDVkd0g5TUlWYjU0UWozakZlQzJRUl9Gb2RQVXRaV3kzWk16UjZGVTVCT2l2QUxDUmRaY3BTYk5qNVNOTy0?oc=5): Enterprise AI struggles to grow without linking front and back office systems.
+5. [Bndrwe/bob](https://github.com/Bndrwe/bob): A faster 3D modeling tool for AI agents compared to Blender.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
 
 ## In 30 seconds
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
-- [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors)
-- [stencil-hq/tern](https://github.com/stencil-hq/tern)
+- [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)
+- [The next generation of game development](https://openai.com/index/next-generation-game-development)
+- [Bndrwe/bob](https://github.com/Bndrwe/bob)
 
 ## Releases
-- **[How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors)**  
-  OpenAI | 18 Dec
-  Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.
-- **[Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo)**  
-  OpenAI | 18 Dec
-  GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
+- **[The next generation of game development](https://openai.com/index/next-generation-game-development)**  
+  OpenAI | 21 Dec
+  OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
+- **[70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)**  
+  Google AI | 21 Dec
+  Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.
+- **[Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)**  
+  Hugging Face | 21 Dec
+- **[Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)**  
+  Anthropic news (community feed) | 21 Dec
+  We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
+- **[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)**  
+  OpenAI | 21 Dec
+  Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
 
 ## Trending AI tools
-- **[stencil-hq/tern](https://github.com/stencil-hq/tern)**  
-  GitHub (new and rising) | 2.1K stars | about 169 stars a day | Rust | MIT | created 9 Dec
-  ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
-- **[chen9965/shift](https://github.com/chen9965/shift)**  
-  GitHub (new and rising) | 1.4K stars | about 67 stars a day | JavaScript | MIT | created 30 Nov
-  Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.
+- **[Bndrwe/bob](https://github.com/Bndrwe/bob)**  
+  GitHub (new and rising) | 2.8K stars | about 880 stars a day | Python | MIT | created 19 Dec
+  3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.
+- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)**  
+  GitHub (new and rising) | 2.5K stars | about 456 stars a day | JavaScript | MIT | created 16 Dec
+  Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
 
 ## What users are saying
-- **[Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)**  
-  Hacker News | 1545 points | 622 comments | 20 Dec
-- **[The Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)**  
-  Simon Willison | 21 Dec
-  The Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that...
-- **[Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)**  
-  Hacker News | 1297 points | 628 comments | 21 Dec
-- **[datasette-open-data-search 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/)**  
-  Simon Willison | 19 Dec
-  Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video. Tags: datasette
-- **[I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)**  
-  Hacker News | 761 points | 188 comments | 21 Dec
+- **[I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)**  
+  Hacker News | 864 points | 454 comments | 21 Dec
+- **[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)**  
+  Simon Willison | 22 Dec
+  Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task...
+- **[OpenAI Voyager](https://openai.com/index/voyager/)**  
+  Hacker News | 550 points | 397 comments | 21 Dec
+- **[Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/)**  
+  Simon Willison | 22 Dec
+- **[Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)**  
+  Hacker News | 573 points | 273 comments | 21 Dec
 
 ## Reusable code
-- **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)**  
-  GitHub (new reusable code) | 21.0K stars | about 439 stars a day | MIT | created 3 Nov
-  Agent skills
-- **[WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh)**  
-  GitHub (popular templates) | 9.3K stars | Python | MIT
-  A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。
-- **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)**  
-  GitHub (new reusable code) | 32.2K stars | about 435 stars a day | JavaScript | MIT | created 8 Oct
-  An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D...
-- **[FlorianBruniaux/claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)**  
-  GitHub (popular templates) | 7.7K stars | Python | CC-BY-SA-4.0
-  The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.
-- **[kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)**  
-  GitHub (new reusable code) | 9.7K stars | about 113 stars a day | HTML | MIT | created 26 Sep
-  A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
+- **[QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html)**  
+  GitHub (new reusable code) | 7.1K stars | about 87 stars a day | JavaScript | MIT | created 2 Oct
+  Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
+- **[e2b-dev/fragments](https://github.com/e2b-dev/fragments)**  
+  GitHub (popular templates) | 6.4K stars | TypeScript | Apache-2.0
+  Open-source Next.js template for building apps that are fully generated by AI. By E2B.
 
 ## AI for integration
-- **[How CIOs can rescue ‘stranded’ agentic ROI](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNODBvZ2JZYW1ONUI2NmNmUjNoZ3VvX0k0TTlfUkRBTTVNRnQwb1dteFNaYWo0dkRZUkJEV3ltd0htSkstRW5rdlNUUTRERVFQSmRBeFlrdm1RVHVyOEttenBIR3MwQl9ONTlKZVM2dFBsQTJsMUdkbGlFcHoxaUtCLVQ2UzNDdGRV?oc=5)**  
+- **[AS2 messages using a Premium integration account and private access to KeyVault](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/as2-messages-using-a-premium-integration-account-and-private/ba-p/4583742)**  
+  Azure Integration Services blog | 21 Dec
+  Why this matters B2B teams that exchange AS2 messages usually want two things: Messages signed with a private certificate whose private key never leaves Azure Key Vault. A...
+- **[Why enterprise AI can’t scale without connecting the front and back office](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlpCNnFMbFFQOVVtQ2Excmc4blhLNFJCQmRoSHZNRnVYbkZ2UmJFTVRKcU5Sd0d5VktWS2I4b0wtWkJ2dTVuY0RRTDBIMk9JQm5GM3UzM0ZwQmtsRXRoQXFzT2dTWUlReGxyOWhBZGx3bkF4UlhDZDVkd0g5TUlWYjU0UWozakZlQzJRUl9Gb2RQVXRaV3kzWk16UjZGVTVCT2l2QUxDUmRaY3BTYk5qNVNOTy0?oc=5)**  
   CIO | 21 Dec
-- **[Azure/logicapps](https://github.com/Azure/logicapps)**  
-  GitHub (Azure Logic Apps) | 430 stars | ABAP | MIT
-  Azure Logic Apps labs, samples, and tools
+- **[Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX)**  
+  GitHub (Azure Logic Apps) | 118 stars | TypeScript | MIT
 
 Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Sources that failed: Microsoft AI news (HTTP 301 The HTTP server returned a redirect error that would lead to ).
