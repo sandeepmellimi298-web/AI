@@ -1,15 +1,15 @@
 # AI Updates Digest - Tuesday, 22 December 2026
 
-17 items from the last 36 hours. Items sent on earlier days are left out.
+19 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX): Azure/LogicAppsUX is a GitHub repository for the user experience of Azure Logic Apps.
-2. [e2b-dev/fragments](https://github.com/e2b-dev/fragments): A Next.js template for AI-generated apps by E2B.
-3. [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html): A GitHub project for an AI agent that answers questions with readable one-page HTML.
-4. [Why enterprise AI can’t scale without connecting the front and back office](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlpCNnFMbFFQOVVtQ2Excmc4blhLNFJCQmRoSHZNRnVYbkZ2UmJFTVRKcU5Sd0d5VktWS2I4b0wtWkJ2dTVuY0RRTDBIMk9JQm5GM3UzM0ZwQmtsRXRoQXFzT2dTWUlReGxyOWhBZGx3bkF4UlhDZDVkd0g5TUlWYjU0UWozakZlQzJRUl9Gb2RQVXRaV3kzWk16UjZGVTVCT2l2QUxDUmRaY3BTYk5qNVNOTy0?oc=5): Enterprise AI struggles to grow without linking front and back office systems.
-5. [Bndrwe/bob](https://github.com/Bndrwe/bob): A faster 3D modeling tool for AI agents compared to Blender.
+1. [Azure-Samples/azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo): A sample app that uses Azure AI Search and OpenAI to create a ChatGPT-like conversation tool.
+2. [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX): Azure/LogicAppsUX is a GitHub repository for Azure Logic Apps user experience improvements.
+3. [e2b-dev/fragments](https://github.com/e2b-dev/fragments): An open-source Next.js template for AI-generated apps by E2B.
+4. [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html): A GitHub project for an AI agent that answers complex questions in a readable one-page HTML format.
+5. [Bndrwe/bob](https://github.com/Bndrwe/bob): A tool for 3D modeling, lighting, and path tracing for AI agents that's 194 times faster than Blender.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
@@ -17,7 +17,7 @@
 ## In 30 seconds
 - [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)
 - [The next generation of game development](https://openai.com/index/next-generation-game-development)
-- [Bndrwe/bob](https://github.com/Bndrwe/bob)
+- [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
 
 ## Releases
 - **[The next generation of game development](https://openai.com/index/next-generation-game-development)**  
@@ -31,30 +31,32 @@
 - **[Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)**  
   Anthropic news (community feed) | 21 Dec
   We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
-- **[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)**  
+- **[Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)**  
   OpenAI | 21 Dec
-  Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
+  With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.
 
 ## Trending AI tools
+- **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)**  
+  Hacker News | 69 points | 5 comments | 22 Dec
 - **[Bndrwe/bob](https://github.com/Bndrwe/bob)**  
-  GitHub (new and rising) | 2.8K stars | about 880 stars a day | Python | MIT | created 19 Dec
+  GitHub (new and rising) | 2.9K stars | about 830 stars a day | Python | MIT | created 19 Dec
   3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.
 - **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)**  
-  GitHub (new and rising) | 2.5K stars | about 456 stars a day | JavaScript | MIT | created 16 Dec
+  GitHub (new and rising) | 2.6K stars | about 443 stars a day | JavaScript | MIT | created 16 Dec
   Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
 
 ## What users are saying
 - **[I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)**  
-  Hacker News | 864 points | 454 comments | 21 Dec
+  Hacker News | 887 points | 460 comments | 21 Dec
 - **[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)**  
   Simon Willison | 22 Dec
   Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task...
 - **[OpenAI Voyager](https://openai.com/index/voyager/)**  
-  Hacker News | 550 points | 397 comments | 21 Dec
+  Hacker News | 623 points | 409 comments | 21 Dec
 - **[Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/)**  
   Simon Willison | 22 Dec
-- **[Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)**  
-  Hacker News | 573 points | 273 comments | 21 Dec
+- **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)**  
+  Hacker News | 713 points | 247 comments | 22 Dec
 
 ## Reusable code
 - **[QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html)**  
@@ -72,6 +74,9 @@
   CIO | 21 Dec
 - **[Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX)**  
   GitHub (Azure Logic Apps) | 118 stars | TypeScript | MIT
+- **[Azure-Samples/azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo)**  
+  GitHub (Azure AI samples) | 7.8K stars | Python | MIT
+  A sample app for the Retrieval-Augmented Generation pattern running in Azure, using Azure AI Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and...
 
 Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Sources that failed: Microsoft AI news (HTTP 301 The HTTP server returned a redirect error that would lead to ).
