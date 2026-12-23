@@ -1,83 +1,82 @@
-# AI Updates Digest - Tuesday, 22 December 2026
+# AI Updates Digest - Wednesday, 23 December 2026
 
-19 items from the last 36 hours. Items sent on earlier days are left out.
+18 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Azure-Samples/azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo): A sample app that uses Azure AI Search and OpenAI to create a ChatGPT-like conversation tool.
-2. [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX): Azure/LogicAppsUX is a GitHub repository for Azure Logic Apps user experience improvements.
-3. [e2b-dev/fragments](https://github.com/e2b-dev/fragments): An open-source Next.js template for AI-generated apps by E2B.
-4. [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html): A GitHub project for an AI agent that answers complex questions in a readable one-page HTML format.
-5. [Bndrwe/bob](https://github.com/Bndrwe/bob): A tool for 3D modeling, lighting, and path tracing for AI agents that's 194 times faster than Blender.
+1. [vstorm-co/full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template): A template for quickly creating a full-stack AI app with FastAPI, Next.js, and various integrations.
+2. [Azure/logicapps-labs](https://github.com/Azure/logicapps-labs): Learn Azure Logic Apps with hands-on, step-by-step labs organized by topic.
+3. [Azure-Samples/chat-with-your-data-solution-accelerator](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator): A tool to quickly build chat apps with AI that can search and answer questions.
+4. [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/): Google DeepMind tests security oversight for AI agents.
+5. [benjitaylor/skills](https://github.com/benjitaylor/skills): New reusable code for AI coding agents' skills.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
 
 ## In 30 seconds
-- [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)
-- [The next generation of game development](https://openai.com/index/next-generation-game-development)
-- [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+- [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
+- [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)
 
 ## Releases
-- **[The next generation of game development](https://openai.com/index/next-generation-game-development)**  
-  OpenAI | 21 Dec
-  OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
-- **[70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)**  
-  Google AI | 21 Dec
-  Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.
-- **[Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)**  
+- **[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)**  
+  OpenAI | 23 Dec
+  Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
+- **[Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)**  
+  Google DeepMind | 22 Dec
+  An early assessment of Google DeepMind’s built-in security oversight agent.
+- **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)**  
   Hugging Face | 21 Dec
-- **[Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)**  
-  Anthropic news (community feed) | 21 Dec
-  We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
-- **[Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)**  
-  OpenAI | 21 Dec
-  With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.
+- **[An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)**  
+  OpenAI | 22 Dec
+  OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 
 ## Trending AI tools
-- **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)**  
-  Hacker News | 69 points | 5 comments | 22 Dec
-- **[Bndrwe/bob](https://github.com/Bndrwe/bob)**  
-  GitHub (new and rising) | 2.9K stars | about 830 stars a day | Python | MIT | created 19 Dec
-  3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.
-- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)**  
-  GitHub (new and rising) | 2.6K stars | about 443 stars a day | JavaScript | MIT | created 16 Dec
-  Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)**  
+  GitHub (new and rising) | 1.7K stars | about 539 stars a day | TypeScript | created 20 Dec
+  Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
 
 ## What users are saying
-- **[I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/)**  
-  Hacker News | 887 points | 460 comments | 21 Dec
-- **[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)**  
-  Simon Willison | 22 Dec
-  Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task...
-- **[OpenAI Voyager](https://openai.com/index/voyager/)**  
-  Hacker News | 623 points | 409 comments | 21 Dec
-- **[Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/)**  
-  Simon Willison | 22 Dec
-- **[Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/)**  
-  Hacker News | 713 points | 247 comments | 22 Dec
+- **[Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)**  
+  Hacker News | 1684 points | 512 comments | 22 Dec
+- **[datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/)**  
+  Simon Willison | 23 Dec
+  Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was...
+- **[Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)**  
+  Hacker News | 1257 points | 556 comments | 22 Dec
+- **[llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/)**  
+  Simon Willison | 23 Dec
+  Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude
+- **[DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)**  
+  Hacker News | 1185 points | 628 comments | 22 Dec
 
 ## Reusable code
-- **[QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html)**  
-  GitHub (new reusable code) | 7.1K stars | about 87 stars a day | JavaScript | MIT | created 2 Oct
-  Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
-- **[e2b-dev/fragments](https://github.com/e2b-dev/fragments)**  
-  GitHub (popular templates) | 6.4K stars | TypeScript | Apache-2.0
-  Open-source Next.js template for building apps that are fully generated by AI. By E2B.
+- **[Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill)**  
+  GitHub (new reusable code) | 7.0K stars | about 90 stars a day | Python | MIT | created 7 Oct
+  Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer...
+- **[vstorm-co/full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template)**  
+  GitHub (popular templates) | 2.0K stars | Python | MIT
+  Full-stack AI app generator — FastAPI + Next.js with AI Agents, RAG, streaming, auth, and 20+ integrations out of the box.
+- **[t3dotgg/tstack](https://github.com/t3dotgg/tstack)**  
+  GitHub (new reusable code) | 5.4K stars | about 89 stars a day | Python | MIT | created 24 Oct
+  The agent skills I use every day. Works with Claude Code and Codex.
+- **[benjitaylor/skills](https://github.com/benjitaylor/skills)**  
+  GitHub (new reusable code) | 4.8K stars | about 82 stars a day | TypeScript | created 26 Oct
+  Skills for AI coding agents.
+- **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui)**  
+  GitHub (new reusable code) | 4.8K stars | about 57 stars a day | Python | MIT | created 30 Sep
+  UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。
 
 ## AI for integration
-- **[AS2 messages using a Premium integration account and private access to KeyVault](https://techcommunity.microsoft.com/t5/azure-integration-services-blog/as2-messages-using-a-premium-integration-account-and-private/ba-p/4583742)**  
-  Azure Integration Services blog | 21 Dec
-  Why this matters B2B teams that exchange AS2 messages usually want two things: Messages signed with a private certificate whose private key never leaves Azure Key Vault. A...
-- **[Why enterprise AI can’t scale without connecting the front and back office](https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlpCNnFMbFFQOVVtQ2Excmc4blhLNFJCQmRoSHZNRnVYbkZ2UmJFTVRKcU5Sd0d5VktWS2I4b0wtWkJ2dTVuY0RRTDBIMk9JQm5GM3UzM0ZwQmtsRXRoQXFzT2dTWUlReGxyOWhBZGx3bkF4UlhDZDVkd0g5TUlWYjU0UWozakZlQzJRUl9Gb2RQVXRaV3kzWk16UjZGVTVCT2l2QUxDUmRaY3BTYk5qNVNOTy0?oc=5)**  
-  CIO | 21 Dec
-- **[Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX)**  
-  GitHub (Azure Logic Apps) | 118 stars | TypeScript | MIT
-- **[Azure-Samples/azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo)**  
-  GitHub (Azure AI samples) | 7.8K stars | Python | MIT
-  A sample app for the Retrieval-Augmented Generation pattern running in Azure, using Azure AI Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and...
+- **[Incapsulate - Salesforce for city services](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpb0FsMnE3LXV1Z0hjbWN0dVJVTWY4VVY3cDJza3RZYVFmZkVmME5vcnF1WU9oNVZRZ2htYmNNMm1RczZTNGc?oc=5)**  
+  yespress.io | 21 Dec
+- **[Azure/logicapps-labs](https://github.com/Azure/logicapps-labs)**  
+  GitHub (Azure Logic Apps) | 17 stars | CSS | MIT
+  Grab and go resources to learn about Azure Logic Apps. The labs are organized by topic and are designed to be hands-on, with step-by-step instructions.
+- **[Azure-Samples/chat-with-your-data-solution-accelerator](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator)**  
+  GitHub (Azure AI samples) | 1.2K stars | Python | MIT
+  A Solution Accelerator for the RAG pattern running in Azure, using Azure AI Search for retrieval and Azure OpenAI large language models to power ChatGPT-style and Q&A experiences...
 
-Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
-Sources that failed: Microsoft AI news (HTTP 301 The HTTP server returned a redirect error that would lead to ).
+Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Trending does not mean trusted: read a repository before you run its code.
