@@ -1,15 +1,15 @@
 {
   "version": "1.0",
-  "finished": "2026-12-23T08:55:09+00:00",
+  "finished": "2026-12-24T02:23:42+00:00",
   "python": "3.14.4",
   "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
   "window_hours": 36.0,
-  "total_items": 18,
+  "total_items": 15,
   "sections": {
-    "releases": 3,
+    "releases": 2,
     "tools": 2,
     "community": 5,
-    "code": 5,
+    "code": 3,
     "integration": 3
   },
   "sources": [
@@ -17,23 +17,23 @@
       "source": "Hacker News",
       "ok": true,
       "optional": false,
-      "fetched": 25,
-      "kept": 3,
-      "seconds": 0.9
+      "fetched": 31,
+      "kept": 5,
+      "seconds": 0.7
     },
     {
       "source": "GitHub",
       "ok": true,
       "optional": false,
-      "fetched": 67,
-      "kept": 9,
-      "seconds": 13.8
+      "fetched": 66,
+      "kept": 5,
+      "seconds": 13.4
     },
     {
       "source": "OpenAI",
       "ok": true,
       "optional": false,
-      "fetched": 1490,
+      "fetched": 1492,
       "kept": 2,
       "seconds": 0.2
     },
@@ -43,14 +43,14 @@
       "optional": false,
       "fetched": 20,
       "kept": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "source": "Google DeepMind",
       "ok": true,
       "optional": false,
       "fetched": 100,
-      "kept": 1,
+      "kept": 0,
       "seconds": 0.1
     },
     {
@@ -59,7 +59,7 @@
       "optional": false,
       "fetched": 10,
       "kept": 0,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "source": "Mistral AI",
@@ -107,7 +107,7 @@
       "optional": false,
       "fetched": 47,
       "kept": 0,
-      "seconds": 0.1
+      "seconds": 0.3
     },
     {
       "source": "News: Logic Apps and AI",
@@ -115,7 +115,7 @@
       "optional": true,
       "fetched": 0,
       "kept": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "source": "News: SAP Integration Suite and AI",
@@ -129,12 +129,12 @@
       "source": "News: TIBCO, MuleSoft and AI",
       "ok": true,
       "optional": true,
-      "fetched": 12,
+      "fetched": 10,
       "kept": 1,
       "seconds": 0.2
     }
   ],
-  "digest_file": "/home/runner/work/AI/AI/ai-updates-digest/out/digest-2026-12-23.html",
+  "digest_file": "/home/runner/work/AI/AI/ai-updates-digest/out/digest-2026-12-24.html",
   "email": {
     "attempted": false,
     "sent": false
@@ -143,17 +143,17 @@
     "ok": true,
     "model": "phi4-mini",
     "ollama": "0.40.16",
-    "items": 18,
+    "items": 15,
     "picks": 5,
     "sentences": 5,
     "by_meaning": true,
     "files": [
-      "digest-2026-12-23.html",
-      "digest-2026-12-23.md",
+      "digest-2026-12-24.html",
+      "digest-2026-12-24.md",
       "latest.html",
       "latest.md"
     ],
     "notes": [],
-    "seconds": 27.2
+    "seconds": 29.3
   }
 }
