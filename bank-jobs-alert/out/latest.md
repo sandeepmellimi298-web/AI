@@ -1,10 +1,10 @@
-# Bank Jobs Alert - Wednesday, 23 December 2026
+# Bank Jobs Alert - Thursday, 24 December 2026
 
 1 new items from the last 36 hours. Items sent on earlier days are left out.
 
 ## Government banks
 
-- **IBPS**: [Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ1NQdlZxLWNKcS1lUXp3WUNBb3A4ZHd1R214WnhRd2NLeVVwbmNCaGtuS09vN0JtNGppUnpyTWhYQ0pFNWM5SXJoVnU5Wm1abDVzTENydGxrdl9lTk1wLVNOWEVRQmZvVnZVXzZ4d1ZYYklSOTEwQWt2WlBWZjBmb1NNT0R4N1JiQ3JfakFhemdfYUI2Y2F2blFzMVZRSmtPRFpPSnZlRnMxa1lHZGlERkhMWHlMM2t2LXlEV0NfS2FtaFR2dXN5NHNyX1poV3FFOW9wZDIyU3NXWndFMVl30gHmAUFVX3lxTE9QQ3lYUHRaaExNX2FMLUxEek41Ml9IMXktUVRKSjR4TnFVVk1NV2hkeUxmanczX1g4dHNGWEJuNm5oODVvdkFEYWI0cmc1elB3UHZrc3dtUHBRYVpZMk9za0VVaUE5bkZ1ZXkxVXJrSVM2NHpfcUxBZTlZTmRXZG9IY3UtdVJvVElMOFVNWGgyYWtCZ3hwMEdPQjZYZjZNb0xDemJZcVc3b3dDTDJJZ2FIMDBwN2ZUWkhWMkhCWDJfSnpvNVhpV041N2YyNHVVckRfX19YQlFlb0ZvSEZUQ2RWdXlTbGdB?oc=5) (5 posts, Jagran Josh, 23 Dec)
+- **Canara Bank**: [Canara Bank Recruitment 2026 – Apply Online for 2 Internal Ombudsman, Chief Digital Officer Posts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRzRwR1J1eEpIQnlmSTdYVzE4Y3dVWTl5RURrRjU1WHp0N1M4NWZtOU1lS2pNWjk3T21BMGZIMG1vUVBRUVZ6QzBMajAyWEM4ZllnLTJCYmFYcVIxenhSSFZveWFfVjhYZHNIeFR2S3VtOXRRM0hCRF9hZVlZcTR4MjM2ZVdOOE5KaERnb2NsdnJtT01lVlIxaG1UVS1FdVpwQm84dHR3Zm54ZVdTbmJxRU5LX0Z6OFNxYnVNajdZblZ2ODJNUmEwUWR5bVBUQXlONWZtUlQ1WQ?oc=5) (FreeJobAlert.Com, 23 Dec)
 
 ## Private banks
 
