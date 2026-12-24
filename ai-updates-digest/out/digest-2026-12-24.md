@@ -1,15 +1,15 @@
 # AI Updates Digest - Thursday, 24 December 2026
 
-15 items from the last 36 hours. Items sent on earlier days are left out.
+16 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
 1. [Azure-Samples/AI-Gateway](https://github.com/Azure-Samples/AI-Gateway): Labs will test AI models, servers, and agents using Azure's AI Gateway.
 2. [RyanAlberts/best-of-Agent-Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses): A ranked list of AI agent tools, templates, and resources updated weekly.
-3. [Azure/logicapps-migration-agent](https://github.com/Azure/logicapps-migration-agent): VS Code extension to help move BizTalk, MuleSoft, and similar systems to Azure Logic Apps.
-4. [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1): A Sonnet for Another Machine explores creative and social behaviors in AI teams.
-5. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/): Scientists get access to a new AI tool called Mistral Discovery.
+3. [Azure/logicapps-migration-agent](https://github.com/Azure/logicapps-migration-agent): VS Code extension helps move BizTalk, MuleSoft to Azure Logic Apps.
+4. [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1): A sonnet written for a machine by AI researchers.
+5. [Animating worlds](https://openai.com/index/animating-worlds): Artists can use AI to create and edit animations.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
@@ -29,22 +29,25 @@
 
 ## Trending AI tools
 - **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)**  
-  Hacker News | 352 points | 169 comments | 23 Dec
+  Hacker News | 430 points | 195 comments | 23 Dec
+- **[rustyardorg/rustyard](https://github.com/rustyardorg/rustyard)**  
+  GitHub (new and rising) | 1.4K stars | about 144 stars a day | Rust | MIT | created 14 Dec
+  Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
 - **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)**  
-  Hacker News | 308 points | 90 comments | 23 Dec
+  Hacker News | 318 points | 97 comments | 23 Dec
 
 ## What users are saying
 - **[Tell HN: Claude is stopping my everything](https://news.ycombinator.com/item?id=51019938)**  
-  Hacker News | 1586 points | 711 comments | 23 Dec
+  Hacker News | 1603 points | 723 comments | 23 Dec
 - **[Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/)**  
   Simon Willison | 24 Dec
-- **[Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/)**  
-  Hacker News | 1564 points | 328 comments | 22 Dec
+- **[Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)**  
+  Hacker News | 525 points | 430 comments | 23 Dec
 - **[Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)**  
   Simon Willison | 23 Dec
   When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s...
-- **[Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756)**  
-  Hacker News | 528 points | 532 comments | 22 Dec
+- **[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)**  
+  Hacker News | 823 points | 110 comments | 23 Dec
 
 ## Reusable code
 - **[nanaism/yomiyasu](https://github.com/nanaism/yomiyasu)**  

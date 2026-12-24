@@ -1,13 +1,13 @@
 {
   "version": "1.0",
-  "finished": "2026-12-24T02:23:42+00:00",
+  "finished": "2026-12-24T09:00:30+00:00",
   "python": "3.14.4",
   "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
   "window_hours": 36.0,
-  "total_items": 15,
+  "total_items": 16,
   "sections": {
     "releases": 2,
-    "tools": 2,
+    "tools": 3,
     "community": 5,
     "code": 3,
     "integration": 3
@@ -17,17 +17,17 @@
       "source": "Hacker News",
       "ok": true,
       "optional": false,
-      "fetched": 31,
+      "fetched": 25,
       "kept": 5,
-      "seconds": 0.7
+      "seconds": 6.1
     },
     {
       "source": "GitHub",
       "ok": true,
       "optional": false,
-      "fetched": 66,
-      "kept": 5,
-      "seconds": 13.4
+      "fetched": 67,
+      "kept": 6,
+      "seconds": 13.3
     },
     {
       "source": "OpenAI",
@@ -75,7 +75,7 @@
       "optional": false,
       "fetched": 100,
       "kept": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "source": "Anthropic news (community feed)",
@@ -83,7 +83,7 @@
       "optional": true,
       "fetched": 301,
       "kept": 0,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "source": "Simon Willison",
@@ -107,7 +107,7 @@
       "optional": false,
       "fetched": 47,
       "kept": 0,
-      "seconds": 0.3
+      "seconds": 0.1
     },
     {
       "source": "News: Logic Apps and AI",
@@ -121,7 +121,7 @@
       "source": "News: SAP Integration Suite and AI",
       "ok": true,
       "optional": true,
-      "fetched": 1,
+      "fetched": 0,
       "kept": 0,
       "seconds": 0.2
     },
@@ -129,7 +129,7 @@
       "source": "News: TIBCO, MuleSoft and AI",
       "ok": true,
       "optional": true,
-      "fetched": 10,
+      "fetched": 9,
       "kept": 1,
       "seconds": 0.2
     }
@@ -143,7 +143,7 @@
     "ok": true,
     "model": "phi4-mini",
     "ollama": "0.40.16",
-    "items": 15,
+    "items": 16,
     "picks": 5,
     "sentences": 5,
     "by_meaning": true,
@@ -154,6 +154,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 29.3
+    "seconds": 18.2
   }
 }
