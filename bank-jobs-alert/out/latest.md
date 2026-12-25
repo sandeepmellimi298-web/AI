@@ -1,10 +1,20 @@
-# Bank Jobs Alert - Thursday, 24 December 2026
+# Bank Jobs Alert - Friday, 25 December 2026
 
-1 new items from the last 36 hours. Items sent on earlier days are left out.
+2 new items from the last 36 hours. Items sent on earlier days are left out.
+
+<!-- ai-brief:start -->
+## AI picks
+
+1. [IBPS Clerk Recruitment 2026 (CRP CSA-XVI) Last Date Extended - Apply Online 11403 Posts](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVHNWUXVHWG0teU4zMW5TTVg3a1ZhbkZueUlTS0J0ZUdLUF9GZy1OZnFqRl9Famp5VjlybmZhUDBKVlNEZWtKVmVNdVJvdjZyeWRQLUFreW1pM0FLamdCWUhGSXRWUTR0aU11TEpCa1g2QXhjOW54R0dDclpZQndBTWhmajd0bWg0elAzRUcwRjJMbHZwU3VZbTdyZU9vMzUyOURmSW92Rm1JckFS?oc=5): IBPS Clerk Recruitment 2026: Last date extended, apply online for 11,403 posts.
+2. [IBPS PO Vacancy 2026 Increased to 8,302 Posts, Bank-Wise Updated Vacancy List Released, Check Details](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Jel8tRzBpRy1LWGp6dmF5YzVuSjJ4Y084Y0JzNjRQT3pxdF9VczlTWl93SVc5TjIzU3lMLWZGQThBWVRFR0NxWUtBeVlFWmdsdWVYQ28tcEtqLWh3eDlIUWd6M1V3NHQ2UkpIVFZWZjluVjgwcjJIQlJya1M5UQ?oc=5): IBPS released an updated list with 8,302 PO vacancies for 2026.
+
+*A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
+<!-- ai-brief:end -->
 
 ## Government banks
 
-- **Canara Bank**: [Canara Bank Recruitment 2026 – Apply Online for 2 Internal Ombudsman, Chief Digital Officer Posts](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRzRwR1J1eEpIQnlmSTdYVzE4Y3dVWTl5RURrRjU1WHp0N1M4NWZtOU1lS2pNWjk3T21BMGZIMG1vUVBRUVZ6QzBMajAyWEM4ZllnLTJCYmFYcVIxenhSSFZveWFfVjhYZHNIeFR2S3VtOXRRM0hCRF9hZVlZcTR4MjM2ZVdOOE5KaERnb2NsdnJtT01lVlIxaG1UVS1FdVpwQm84dHR3Zm54ZVdTbmJxRU5LX0Z6OFNxYnVNajdZblZ2ODJNUmEwUWR5bVBUQXlONWZtUlQ1WQ?oc=5) (FreeJobAlert.Com, 23 Dec)
+- **IBPS**: [IBPS Clerk Recruitment 2026 (CRP CSA-XVI) Last Date Extended - Apply Online 11403 Posts](https://news.google.com/rss/articles/CBMirAFBVV95cUxQVHNWUXVHWG0teU4zMW5TTVg3a1ZhbkZueUlTS0J0ZUdLUF9GZy1OZnFqRl9Famp5VjlybmZhUDBKVlNEZWtKVmVNdVJvdjZyeWRQLUFreW1pM0FLamdCWUhGSXRWUTR0aU11TEpCa1g2QXhjOW54R0dDclpZQndBTWhmajd0bWg0elAzRUcwRjJMbHZwU3VZbTdyZU9vMzUyOURmSW92Rm1JckFS?oc=5) (11,403 posts, FreeJobAlert.Com, 24 Dec)
+- **IBPS**: [IBPS PO Vacancy 2026 Increased to 8,302 Posts, Bank-Wise Updated Vacancy List Released, Check Details](https://news.google.com/rss/articles/CBMifkFVX3lxTE1Jel8tRzBpRy1LWGp6dmF5YzVuSjJ4Y084Y0JzNjRQT3pxdF9VczlTWl93SVc5TjIzU3lMLWZGQThBWVRFR0NxWUtBeVlFWmdsdWVYQ28tcEtqLWh3eDlIUWd6M1V3NHQ2UkpIVFZWZjluVjgwcjJIQlJya1M5UQ?oc=5) (8,302 posts, Bankersadda, 24 Dec)
 
 ## Private banks
 
