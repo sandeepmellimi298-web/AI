@@ -5,11 +5,11 @@
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [mirabase/mirabase](https://github.com/mirabase/mirabase): Mirabase helps AI agents understand their context by organizing files.
-2. [Azure/logicapps-sdk](https://github.com/Azure/logicapps-sdk): This item is about the Azure Logic Apps Software Development Kit.
-3. [Azure-Samples/aisearch-openai-rag-audio](https://github.com/Azure-Samples/aisearch-openai-rag-audio): An example of using voice search with AI to generate responses.
-4. [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight): Backers of open-source AI plan to protest in Washington.
-5. [PycKamil/skyfall](https://github.com/PycKamil/skyfall): A macOS app that helps with computer tasks locally, using Apple AI, without sending data to the cloud.
+1. [mirabase/mirabase](https://github.com/mirabase/mirabase): Mirabase is an open-source system for AI agents to manage memory and context.
+2. [AI is embedding intelligence and efficiency into the IT operations landscape at lower costs](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjNxU29jVVZJLU1wbzFzQ19pYVdHdFpiVUQtdVhnT2lMam9kWFFBMFFZd0RTX3F3dmQ3T0pNX2J4VS1TMUxjcUN3VUxBeDdKQ3NpQmc0eFo0SkRmVlJ3MmpNTTBPV244SHBHbEk4c1g4ODJaQWNIQzlRaUt5aG9GcTZXY0pJOXJDTXR5QUZONkVnTDhla3pOXzg4RnJfNkFUX3RzbFRLM21RYlhCaEY1TUwwakVTOFg3QlpabVJleTA2SHMzanZWUHNHV3Q?oc=5): AI is making IT work better and cheaper.
+3. [Azure/logicapps-sdk](https://github.com/Azure/logicapps-sdk): This item is about the Azure Logic Apps software development kit.
+4. [PycKamil/skyfall](https://github.com/PycKamil/skyfall): A macOS app that helps with computer tasks locally using AI.
+5. [WASasquatch/was-node-suite-comfyui](https://github.com/WASasquatch/was-node-suite-comfyui): A GitHub template for creating professional-looking images with AI editing tools.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
@@ -24,23 +24,23 @@ Nothing notable in this period.
 
 ## Trending AI tools
 - **[PycKamil/skyfall](https://github.com/PycKamil/skyfall)**  
-  GitHub (new and rising) | 2.7K stars | about 518 stars a day | Swift | MIT | created 20 Dec
+  GitHub (new and rising) | 2.8K stars | about 514 stars a day | Swift | MIT | created 20 Dec
   A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
 - **[mirabase/mirabase](https://github.com/mirabase/mirabase)**  
-  GitHub (new and rising) | 1.5K stars | about 84 stars a day | TypeScript | Apache-2.0 | created 7 Dec
-  Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files...
+  GitHub (new and rising) | 1.6K stars | about 87 stars a day | TypeScript | Apache-2.0 | created 7 Dec
+  Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted...
 
 ## What users are saying
 - **[Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)**  
-  Hacker News | 1092 points | 667 comments | 24 Dec
+  Hacker News | 1200 points | 721 comments | 24 Dec
 - **[Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/)**  
   Simon Willison | 25 Dec
-- **[Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)**  
-  Hacker News | 1053 points | 377 comments | 24 Dec
-- **[Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707)**  
-  Hacker News | 562 points | 230 comments | 24 Dec
 - **[OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477)**  
-  Hacker News | 450 points | 194 comments | 25 Dec
+  Hacker News | 487 points | 210 comments | 25 Dec
+- **[OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a)**  
+  Hacker News | 347 points | 215 comments | 24 Dec
+- **[Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)**  
+  Hacker News | 199 points | 74 comments | 24 Dec
 
 ## Reusable code
 - **[WASasquatch/was-node-suite-comfyui](https://github.com/WASasquatch/was-node-suite-comfyui)**  
@@ -50,8 +50,8 @@ Nothing notable in this period.
 ## AI for integration
 - **[A.M. Castle shortens its financial close by 20% with Microsoft Fabric](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVo3R1dUUWR0MDBwREpDd0hjN096NV9uYWRmVm9hOXVXcG0wOF9qcVRCR0hGNm1KOUVTNWxvcWxodnk2S1ZKMFlpSnNaLW1aZmlLaEMyU0RmT2JnQnlra3lsM0RDUnVRVkdteWxhejZLOWg1RXJveV82dDVfMk8tV2pDamdjcHZhbTl6eTZNZEprUnJY?oc=5)**  
   Microsoft | 23 Dec
-- **[Third-party access is a first-line cybersecurity priority](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXVWUEFiaFZ6VlU3TzBTaWVFcGQxVkxPRXYyc3haOG9tWkVoWTFCRE9SNVY5d01sc2ZmNUZBN0dEQ09yaUNpVnFQZzVSVXlmb3Z1NWk0bkp5VHdfdjFiZ0lzejRWbmJfTjJJZ05QdlAzd3U5VUsxWWhLLUxOUEVVcG12cDNYX1hGeHUtSktCNGNWQ1BvYXFSQTZRckplZWs?oc=5)**  
-  CIO | 22 Dec
+- **[AI is embedding intelligence and efficiency into the IT operations landscape at lower costs](https://news.google.com/rss/articles/CBMizAFBVV95cUxQcjNxU29jVVZJLU1wbzFzQ19pYVdHdFpiVUQtdVhnT2lMam9kWFFBMFFZd0RTX3F3dmQ3T0pNX2J4VS1TMUxjcUN3VUxBeDdKQ3NpQmc0eFo0SkRmVlJ3MmpNTTBPV244SHBHbEk4c1g4ODJaQWNIQzlRaUt5aG9GcTZXY0pJOXJDTXR5QUZONkVnTDhla3pOXzg4RnJfNkFUX3RzbFRLM21RYlhCaEY1TUwwakVTOFg3QlpabVJleTA2SHMzanZWUHNHV3Q?oc=5)**  
+  CIO | 25 Dec
 - **[Azure/logicapps-sdk](https://github.com/Azure/logicapps-sdk)**  
   GitHub (Azure Logic Apps) | 2 stars | C# | MIT
   Logic Apps SDK
