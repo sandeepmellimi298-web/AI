@@ -1,4 +1,4 @@
-# Gold 22K: ₹11,491 for 1 gram, no new rate (Sat 26 Dec, 9 AM)
+# Gold 22K: ₹11,491 for 1 gram, no new rate (Sat 26 Dec, 4 PM)
 
 **22K gold, 1 gram: ₹11,491**, ▲ ₹126 (+1.11%) from the closing rate of Wednesday 23 Dec
 
