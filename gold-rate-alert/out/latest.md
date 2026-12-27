@@ -1,4 +1,4 @@
-# Gold 22K: ₹11,491 for 1 gram, no new rate (Sat 26 Dec, 9:54 PM)
+# Gold 22K: ₹11,491 for 1 gram, no new rate (Sun 27 Dec, 9 AM)
 
 **22K gold, 1 gram: ₹11,491**, ▲ ₹126 (+1.11%) from the closing rate of Wednesday 23 Dec
 
@@ -20,7 +20,7 @@ With 3% GST, 1 gram of 22K costs about ₹11,836. Making charges are extra. Shop
 
 **Estimate**
 
-- Next official rate (Monday 28 Dec, about 12 noon): about ₹11,461 for 1 gram of 22K (▼ ₹30), likely between ₹11,317 and ₹11,605.
+- Next official rate (tomorrow, about 12 noon): about ₹11,461 for 1 gram of 22K (▼ ₹30), likely between ₹11,317 and ₹11,605.
 - Why: the world gold price fell 0.3% after the last official rate.
 - Check: the last estimate said ₹11,440 and the official rate came at ₹11,516 (₹76 apart). The last 20 estimates were ₹106 apart on average.
 
@@ -32,7 +32,7 @@ With 3% GST, 1 gram of 22K costs about ₹11,836. Making charges are extra. Shop
 - Test: on 650 past days that the model had not seen, the real price was inside the range 81% of the time. In real use so far: inside in 20 of 20.
 - The model gives a range, not a direction: in tests on 5 years of prices no model could say up or down better than chance.
 
-Today is Saturday. There is no new official rate on Saturday and Sunday, and the world gold market is closed. The next official rate comes on Monday 28 Dec at about 12 noon.
+Today is Sunday. There is no new official rate on Saturday and Sunday, and the world gold market is closed. The next official rate comes tomorrow at about 12 noon.
 
 The estimate and the forecast are calculations from world gold prices. Nobody can know the price in advance. They are not advice to buy or sell.
 
