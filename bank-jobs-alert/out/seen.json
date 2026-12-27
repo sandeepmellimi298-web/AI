@@ -4,7 +4,6 @@
   "bank of maharashtra": "2026-12-20",
   "canara bank": "2026-12-24",
   "capitec bank": "2026-12-08",
-  "central bank of india": "2026-11-26",
   "exim bank": "2026-12-12",
   "ibps": "2026-12-25",
   "icici bank": "2026-12-12",
@@ -20,9 +19,9 @@
   "reserve bank of india": "2026-12-07",
   "sainik bank": "2026-12-14",
   "sainik sahakari bank": "2026-12-16",
-  "state bank of india": "2026-12-12",
+  "state bank of india": "2026-12-27",
   "uco bank": "2026-12-15",
-  "union bank of india": "2026-12-01"
+  "union bank of india": "2026-12-27"
  },
  "items": {
   "bank of baroda|105": "2026-12-08",
@@ -35,7 +34,6 @@
   "bank of maharashtra|7721": "2026-12-20",
   "canara bank|officer": "2026-12-24",
   "capitec bank|notice": "2026-12-08",
-  "central bank of india|clerk": "2026-11-26",
   "exim bank|10": "2026-12-12",
   "exim bank|120": "2026-11-27",
   "exim bank|notice": "2026-12-12",
@@ -62,13 +60,14 @@
   "reserve bank of india|officer": "2026-12-07",
   "sainik bank|43": "2026-12-14",
   "sainik sahakari bank|43": "2026-12-16",
-  "state bank of india|1540": "2026-11-26",
   "state bank of india|21": "2026-11-30",
+  "state bank of india|2950": "2026-12-27",
   "state bank of india|60": "2026-12-07",
   "state bank of india|77": "2026-12-07",
   "state bank of india|notice": "2026-12-12",
   "uco bank|notice": "2026-12-15",
   "uco bank|officer": "2026-12-03",
-  "union bank of india|officer": "2026-12-01"
+  "union bank of india|officer": "2026-12-01",
+  "union bank of india|po": "2026-12-27"
  }
 }
