@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "finished": "2026-12-27T02:23:49+00:00",
+  "finished": "2026-12-27T09:00:48+00:00",
   "python": "3.14.4",
   "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
   "window_hours": 36.0,
@@ -17,9 +17,9 @@
       "source": "Hacker News",
       "ok": true,
       "optional": false,
-      "fetched": 16,
+      "fetched": 9,
       "kept": 5,
-      "seconds": 0.6
+      "seconds": 14.0
     },
     {
       "source": "GitHub",
@@ -27,7 +27,7 @@
       "optional": false,
       "fetched": 67,
       "kept": 0,
-      "seconds": 13.4
+      "seconds": 12.8
     },
     {
       "source": "OpenAI",
@@ -35,7 +35,7 @@
       "optional": false,
       "fetched": 1492,
       "kept": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "source": "Google AI",
@@ -51,7 +51,7 @@
       "optional": false,
       "fetched": 100,
       "kept": 0,
-      "seconds": 0.3
+      "seconds": 0.1
     },
     {
       "source": "Microsoft AI news",
@@ -107,7 +107,7 @@
       "optional": false,
       "fetched": 47,
       "kept": 0,
-      "seconds": 0.2
+      "seconds": 0.4
     },
     {
       "source": "News: Logic Apps and AI",
@@ -115,13 +115,13 @@
       "optional": true,
       "fetched": 1,
       "kept": 0,
-      "seconds": 0.3
+      "seconds": 2.6
     },
     {
       "source": "News: SAP Integration Suite and AI",
       "ok": true,
       "optional": true,
-      "fetched": 0,
+      "fetched": 1,
       "kept": 0,
       "seconds": 0.2
     },
@@ -154,6 +154,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 8.7
+    "seconds": 11.6
   }
 }
