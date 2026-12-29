@@ -1,61 +1,58 @@
-# AI Updates Digest - Monday, 28 December 2026
+# AI Updates Digest - Tuesday, 29 December 2026
 
-11 items from the last 84 hours. Items sent on earlier days are left out.
+10 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [oracle-devrel/oracle-ai-developer-hub](https://github.com/oracle-devrel/oracle-ai-developer-hub): GitHub repository with reference apps, notebooks, and workshops for Oracle AI features like RAG and hybrid search.
-2. [yetone/alma](https://github.com/yetone/alma): A new AI agent and GUI client for Herdr on various platforms.
-3. [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)
-4. [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk): A new AI tool for analyzing stocks, RWA, IPOs, and crypto with a hybrid terminal and alerts.
-5. [💻 Falls Church VA IT Pros: Multiple Cloud & DevSecOps Roles $150K+](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRGV5bDEwRTdTcWgzdzZGUFlzY19rY3NwSjYtT21iQnZBTlo1aDltT0ZaQ0ZncThISXA0MzZiTV93UlFfcGluRnRxT2Z6QmpwbzJZZmZrMGlTcGlSeWx6cE11V0ZxS2xwd0VtTjdvdkROMnh3T3V5UUJDamxkc21zSDhXMGhVOUhFNmhqTEZDRWQxblNpZTRQMzBuZ1d5UG9XN2ltQTZzYnpkLTdnSUNJal9qTUNJTS1Vb01vT3RGQ3hGczlxckpJOGZGS2xYMlF5eUIw?oc=5): IT Pros in Falls Church earn over $150K for Cloud and DevSecOps roles.
+1. [Azure-Samples/Legacy-Modernization-Agents](https://github.com/Azure-Samples/Legacy-Modernization-Agents): GitHub project uses AI to modernize old COBOL code to Java Quarkus with Microsoft agents.
+2. [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/): Humans replace AI in some tasks.
+3. [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram): New GitHub code lets you describe your tech stack and get an official architecture diagram.
+4. [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/): Google AI shows 6 ways to stick to 2027 resolutions with an animation featuring different products and a search bar.
+5. [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research): New code helps AI agents research genealogy using various historical records from the former USSR.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
 
 ## In 30 seconds
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
-- [yetone/alma](https://github.com/yetone/alma)
-- [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)
+- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)
+- [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/)
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)
 
 ## Releases
-Nothing notable in this period.
+- **[6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/)**  
+  Google AI | 28 Dec
+  Animation with varying color backgrounds and "2027". Instead of the 0 there are different products, one at a time, and a Google search bar over each product
 
 ## Trending AI tools
-- **[yetone/alma](https://github.com/yetone/alma)**  
-  GitHub (new and rising) | 7.4K stars | about 1.9K stars a day | Go | MIT | created 24 Dec
-  AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-- **[superdesk-one/superdesk](https://github.com/superdesk-one/superdesk)**  
-  GitHub (new and rising) | 2.1K stars | about 257 stars a day | created 20 Dec
-  AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts
+- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)**  
+  GitHub (new and rising) | 4.3K stars | about 1.4K stars a day | JavaScript | MIT | created 26 Dec
+  A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 
 ## What users are saying
-- **[Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)**  
-  Hacker News | 1428 points | 404 comments | 28 Dec
-- **[Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/)**  
-  Simon Willison | 27 Dec
-- **[Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)**  
-  Hacker News | 548 points | 273 comments | 27 Dec
-- **[Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)**  
-  Simon Willison | 27 Dec
-- **[Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)**  
-  Hacker News | 406 points | 316 comments | 27 Dec
+- **[Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)**  
+  Hacker News | 1848 points | 540 comments | 28 Dec
+- **[Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287)**  
+  Hacker News | 595 points | 425 comments | 28 Dec
+- **[Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check)**  
+  Hacker News | 711 points | 245 comments | 29 Dec
+- **[SomebodyGPT – Humans Replace AI](https://somebodygpt.com/)**  
+  Hacker News | 383 points | 176 comments | 28 Dec
+- **[Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en)**  
+  Hacker News | 413 points | 86 comments | 29 Dec
 
 ## Reusable code
-- **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)**  
-  GitHub (new reusable code) | 7.9K stars | about 106 stars a day | Python | MIT | created 15 Oct
-  Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
-- **[oracle-devrel/oracle-ai-developer-hub](https://github.com/oracle-devrel/oracle-ai-developer-hub)**  
-  GitHub (popular templates) | 4.5K stars | Jupyter Notebook
-  Reference apps, notebooks, and workshops for RAG, vector and hybrid search, AI agents, and agent memory on Oracle AI Database and OCI Generative AI, with LangChain and LangGraph...
+- **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)**  
+  GitHub (new reusable code) | 3.4K stars | about 58 stars a day | TypeScript | MIT | created 1 Nov
+  Agent skill: describe your stack in a sentence, get an architecture diagram with official logos
+- **[DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)**  
+  GitHub (new reusable code) | 3.7K stars | about 57 stars a day | Python | MIT | created 25 Oct
+  Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your...
 
 ## AI for integration
-- **[💻 Falls Church VA IT Pros: Multiple Cloud & DevSecOps Roles $150K+](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRGV5bDEwRTdTcWgzdzZGUFlzY19rY3NwSjYtT21iQnZBTlo1aDltT0ZaQ0ZncThISXA0MzZiTV93UlFfcGluRnRxT2Z6QmpwbzJZZmZrMGlTcGlSeWx6cE11V0ZxS2xwd0VtTjdvdkROMnh3T3V5UUJDamxkc21zSDhXMGhVOUhFNmhqTEZDRWQxblNpZTRQMzBuZ1d5UG9XN2ltQTZzYnpkLTdnSUNJal9qTUNJTS1Vb01vT3RGQ3hGczlxckpJOGZGS2xYMlF5eUIw?oc=5)**  
-  NewsBreak: Local News & Alerts | 27 Dec
-- **[6 IT jobs earning more in 2027](https://news.google.com/rss/articles/CBMigwFBVV95cUxNRE5GeUlaVlJ1WlhYNTB3ZW84RWNVSnc1bVFmR2pSUFFZZHlpZ3BRRzhSZ3YwOHRmeGR3NUhnVWZJZEw4NFBNVVNTdWg1cm9aSjd4TTVKTGpaRXdCRHB4alZyV1h1dlVhLUs2YTJTR21FNExBN09HRGFtNlJYNzdSeVg2Yw?oc=5)**  
-  CIO | 23 Dec
+- **[Azure-Samples/Legacy-Modernization-Agents](https://github.com/Azure-Samples/Legacy-Modernization-Agents)**  
+  GitHub (Azure AI samples) | 242 stars | C# | MIT
+  AI-powered COBOL to Java Quarkus modernization agents using Microsoft Agent Framework. Automates legacy mainframe code modernization with intelligent agents for analysis...
 
-Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
-Optional sources not available: Anthropic news (community feed).
+Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Trending does not mean trusted: read a repository before you run its code.
