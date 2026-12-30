@@ -1,58 +1,60 @@
-# AI Updates Digest - Tuesday, 29 December 2026
+# AI Updates Digest - Wednesday, 30 December 2026
 
 10 items from the last 36 hours. Items sent on earlier days are left out.
 
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [Azure-Samples/Legacy-Modernization-Agents](https://github.com/Azure-Samples/Legacy-Modernization-Agents): GitHub repository with AI agents that convert old COBOL code to modern Java Quarkus.
-2. [caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram): A new GitHub tool that describes your software stack and generates an architecture diagram with logos.
-3. [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer): An article about the thought process of a software engineer working on deep learning.
-4. [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/): Google AI shows 6 ways to stick to 2027 resolutions with a search bar animation.
-5. [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research): New code helps AI agents trace family history using old records from the former USSR.
+1. [The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/): Google AI showcases new AI models Frontier, Gemini Titanium, Nano Banana 3, and Lyria 4 in a light blue curved arc.
+2. [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman): A new endless maze designed to trap and test AI attack agents like ARTEX.
+3. [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/): Google plans 60 major product, hardware, and AI announcements for 2026.
+4. [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/): Simon Willison compares using Skydive for voice control in Bambu Studio to Tony Stark's Jarvis.
+5. [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html): Sony's PlayStation privacy policy now includes AI rules that users can't opt out of.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
 
 ## In 30 seconds
-- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)
-- [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/)
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)
+- [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101)
+- [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)
+- [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)
 
 ## Releases
-- **[6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/)**  
-  Google AI | 28 Dec
-  Animation with varying color backgrounds and "2027". Instead of the 0 there are different products, one at a time, and a Google search bar over each product
+- **[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)**  
+  Google AI | 29 Dec
+  Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals
+- **[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)**  
+  Google AI | 29 Dec
+  Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.
 
 ## Trending AI tools
-- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)**  
-  GitHub (new and rising) | 4.5K stars | about 1.3K stars a day | JavaScript | MIT | created 26 Dec
-  A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+- **[Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)**  
+  Hacker News | 66 points | 5 comments | 29 Dec
+- **[thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol)**  
+  GitHub (new and rising) | 2.0K stars | about 204 stars a day | Python | MIT | created 20 Dec
+  New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect...
 
 ## What users are saying
-- **[Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)**  
-  Hacker News | 1979 points | 571 comments | 28 Dec
-- **[Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check)**  
-  Hacker News | 947 points | 326 comments | 29 Dec
-- **[Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287)**  
-  Hacker News | 619 points | 437 comments | 28 Dec
-- **[Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)**  
-  Hacker News | 602 points | 414 comments | 29 Dec
-- **[The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)**  
-  Hacker News | 600 points | 291 comments | 29 Dec
+- **[I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101)**  
+  Hacker News | 909 points | 407 comments | 29 Dec
+- **[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)**  
+  Simon Willison | 30 Dec
+  Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis...
+- **[Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)**  
+  Hacker News | 697 points | 394 comments | 29 Dec
+- **[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)**  
+  Simon Willison | 30 Dec
+  I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re...
+- **[Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil)**  
+  Hacker News | 636 points | 284 comments | 30 Dec
 
 ## Reusable code
-- **[caru-ini/stack-diagram](https://github.com/caru-ini/stack-diagram)**  
-  GitHub (new reusable code) | 3.4K stars | about 58 stars a day | TypeScript | MIT | created 1 Nov
-  Agent skill: describe your stack in a sentence, get an architecture diagram with official logos
-- **[DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)**  
-  GitHub (new reusable code) | 3.8K stars | about 57 stars a day | Python | MIT | created 25 Oct
-  Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your...
+- **[mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt)**  
+  GitHub (popular templates) | 7.8K stars | Rust | MIT
+  A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting.
 
 ## AI for integration
-- **[Azure-Samples/Legacy-Modernization-Agents](https://github.com/Azure-Samples/Legacy-Modernization-Agents)**  
-  GitHub (Azure AI samples) | 242 stars | C# | MIT
-  AI-powered COBOL to Java Quarkus modernization agents using Microsoft Agent Framework. Automates legacy mainframe code modernization with intelligent agents for analysis...
+Nothing notable in this period.
 
 Sources that answered: Hacker News, GitHub, OpenAI, Google AI, Google DeepMind, Microsoft AI news, Mistral AI, Hugging Face, Anthropic news (community feed), Simon Willison, Azure Integration Services blog, Azure updates, News: Logic Apps and AI, News: SAP Integration Suite and AI, News: TIBCO, MuleSoft and AI.
 Trending does not mean trusted: read a repository before you run its code.
