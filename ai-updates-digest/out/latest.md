@@ -5,11 +5,11 @@
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/): Google AI showcases new AI models Frontier, Gemini Titanium, Nano Banana 3, and Lyria 4 in a light blue curved arc.
+1. [The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/): Google AI showcases new AI models Frontier, Gemini Titanium, Nano Banana 3, and Lyria 4 in a light blue curved arc design.
 2. [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman): A new endless maze designed to trap and test AI attack agents like ARTEX.
-3. [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/): Google plans 60 major product, hardware, and AI announcements for 2026.
-4. [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/): Simon Willison compares using Skydive for voice control in Bambu Studio to Tony Stark's Jarvis.
-5. [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html): Sony's PlayStation privacy policy now includes AI rules that users can't opt out of.
+3. [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/): Google shows 60 big product, hardware, and AI launches planned for 2026.
+4. [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/): Simon Willison compares using Skydive to voice control Bambu Studio to Tony Stark's Jarvis.
+5. [thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol): New release Freebotter offers free chatbot features with optional paid upgrades like terminal and screenshare.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
 <!-- ai-brief:end -->
@@ -29,24 +29,24 @@
 
 ## Trending AI tools
 - **[Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman)**  
-  Hacker News | 66 points | 5 comments | 29 Dec
+  Hacker News | 118 points | 21 comments | 29 Dec
 - **[thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol)**  
-  GitHub (new and rising) | 2.0K stars | about 204 stars a day | Python | MIT | created 20 Dec
+  GitHub (new and rising) | 2.0K stars | about 200 stars a day | Python | MIT | created 20 Dec
   New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect...
 
 ## What users are saying
 - **[I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101)**  
-  Hacker News | 909 points | 407 comments | 29 Dec
+  Hacker News | 954 points | 420 comments | 29 Dec
 - **[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)**  
   Simon Willison | 30 Dec
   Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis...
 - **[Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)**  
-  Hacker News | 697 points | 394 comments | 29 Dec
+  Hacker News | 708 points | 408 comments | 29 Dec
 - **[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)**  
   Simon Willison | 30 Dec
   I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re...
 - **[Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil)**  
-  Hacker News | 636 points | 284 comments | 30 Dec
+  Hacker News | 719 points | 335 comments | 30 Dec
 
 ## Reusable code
 - **[mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt)**  
