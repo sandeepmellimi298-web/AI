@@ -5,8 +5,8 @@
 <!-- ai-brief:start -->
 ## AI picks
 
-1. [SBI PO recruitment 2026: Bank selects 1,501 probationary officers, plans 17,000 hires in FY27](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb0JoOWxCM3l4Und5X0pIQmIwVTFSVnBfTF9XcmN1bUNkeHI4akxnX3ZNS2RNSzU0NkRQbVcwRF9JRHlqbkoxbEF2cFpBLWR1cS1kRExuQ0RRTkJKMmtKTlZ6MmNOZDM3bG5BQXNHUDg3UUtJdWNPY282ZEhYLWdRQlg3MU1KWW5Ic0V0NzVDbHJKaXZmdFI0bkFZZU85YVp3X1JFRUpGYVBuNEpZdnZwR2JDQXpTSDhFS0VCU1hKdUFWc0EtMTEwR2xCaUo3T0tRcnp6Wl9YLU80SkdsLWNHNdIB5gFBVV95cUxPa0ZLYXlQMEt5dW9lM0VpdDA3YzZkbHpFMnhnRWNoMVpVY1IzcmlVSGtxQnFXNHM4RDNoUzlwTkQ0LW5FNlZWRHFLT1B6c0JqVkxiYm5lLUNDVTFZTVlyeGlscXVDbHAtUE9FWXpwdlJjMkt4bWtaVTV1NGRzN3RQWENIRXUyM1p3SkdkTWRUOHctbVpEcldXaUU4UTVsbk1JTWNoYWxuV0tzaW5jUXVwX3pCU0lNNGVSampCN2dOTmpZWTBJTG0yMHJiZ0F2dnBVQUlYVDhIVlM4dU5DMkpZRXBaMDlDZw?oc=5): SBI hires 1,501 probationary officers for 2026, plans 17,000 hires in FY27.
-2. [Nainital Bank HR Advisor (On Contract) Recruitment 2026: Apply Offline](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbjlsVENwTUlDLVVNX05JRU5BdnIwYlZtWjdUSHNya25yRUVEb0w2dzJiaHdZV1pmSkFMdUhFek5QdHlaN0tVQjhmczVfZUlSS2lrR3ZDWV95bDhILW9tRk9qemJKM0JFNUg4WUdKSkMzeTZmcnQ0R05OQzhJc25aQXpOWDNMWGpxMnNzUEI4TW95MlY1UENpdDhKd1pzSXBo?oc=5): Nainital Bank is hiring HR advisors on contract for 2026; apply offline.
+1. [Nainital Bank Advisor - IT Recruitment 2026 – Apply Offline](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktCLV8wSTlxQUZodzVpMGFsc2pnVERna01fN2NpM2VhYl9rN253dHJRdTJxZEZ6M3poR3ctMUNNMlFxUno3dzBpUWt6Z3pTTVAtdGxlMWVDWFBBWm1SSGhZblJ1Ul91cjFaaGZRVzFXc0hITmlEY1NVYTRteHNCbHQxOWpUWWVPWmhSYS1PVzBVdTcyRzFPb0w4a1VmLWFs?oc=5): Nainital Bank is hiring advisors and wants to recruit IT staff for 2026; apply offline.
+2. [SBI PO recruitment 2026: Bank selects 1,501 probationary officers, plans 17,000 hires in FY27](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb0JoOWxCM3l4Und5X0pIQmIwVTFSVnBfTF9XcmN1bUNkeHI4akxnX3ZNS2RNSzU0NkRQbVcwRF9JRHlqbkoxbEF2cFpBLWR1cS1kRExuQ0RRTkJKMmtKTlZ6MmNOZDM3bG5BQXNHUDg3UUtJdWNPY282ZEhYLWdRQlg3MU1KWW5Ic0V0NzVDbHJKaXZmdFI0bkFZZU85YVp3X1JFRUpGYVBuNEpZdnZwR2JDQXpTSDhFS0VCU1hKdUFWc0EtMTEwR2xCaUo3T0tRcnp6Wl9YLU80SkdsLWNHNdIB5gFBVV95cUxPa0ZLYXlQMEt5dW9lM0VpdDA3YzZkbHpFMnhnRWNoMVpVY1IzcmlVSGtxQnFXNHM4RDNoUzlwTkQ0LW5FNlZWRHFLT1B6c0JqVkxiYm5lLUNDVTFZTVlyeGlscXVDbHAtUE9FWXpwdlJjMkt4bWtaVTV1NGRzN3RQWENIRXUyM1p3SkdkTWRUOHctbVpEcldXaUU4UTVsbk1JTWNoYWxuV0tzaW5jUXVwX3pCU0lNNGVSampCN2dOTmpZWTBJTG0yMHJiZ0F2dnBVQUlYVDhIVlM4dU5DMkpZRXBaMDlDZw?oc=5): SBI plans to hire 17,000 probationary officers in FY27, after selecting 1,501 for PO roles.
 3. [AP Mahesh Bank Branch Manager Recruitment 2026 – Apply Online](https://news.google.com/rss/articles/CBMilwFBVV95cUxPdjlnLVVsX3MwcV9KY1poZGtuSzMyQ2NYbjFKbTVTamNRSXZqT2JhdUxlY1NwdmhIdjlsMElBaDl6bjFtSG8tU2lrb2lwSjF0Y1h2NUc1T0JDRE9FaFJZVlZxWmd0ZEI4RjJkMm1yUkZfV1ZHWVNNUXRMUC1DYVRITzBwMXlhNEQwNmI5OWt6eDNxZGhxMEtN?oc=5): AP Mahesh Bank is hiring a branch manager in 2026, apply online.
 
 *A small AI model (phi4-mini) picked these items by meaning and wrote the short lines. It ran on this machine, with no outside AI service. It can make mistakes, so check the links.*
@@ -19,7 +19,7 @@
 
 ## Private banks
 
-- **Nainital Bank**: [Nainital Bank HR Advisor (On Contract) Recruitment 2026: Apply Offline](https://news.google.com/rss/articles/CBMioAFBVV95cUxQbjlsVENwTUlDLVVNX05JRU5BdnIwYlZtWjdUSHNya25yRUVEb0w2dzJiaHdZV1pmSkFMdUhFek5QdHlaN0tVQjhmczVfZUlSS2lrR3ZDWV95bDhILW9tRk9qemJKM0JFNUg4WUdKSkMzeTZmcnQ0R05OQzhJc25aQXpOWDNMWGpxMnNzUEI4TW95MlY1UENpdDhKd1pzSXBo?oc=5) (FreeJobAlert.Com, 30 Dec)
+- **Nainital Bank**: [Nainital Bank Advisor - IT Recruitment 2026 – Apply Offline](https://news.google.com/rss/articles/CBMioAFBVV95cUxPcktCLV8wSTlxQUZodzVpMGFsc2pnVERna01fN2NpM2VhYl9rN253dHJRdTJxZEZ6M3poR3ctMUNNMlFxUno3dzBpUWt6Z3pTTVAtdGxlMWVDWFBBWm1SSGhZblJ1Ul91cjFaaGZRVzFXc0hITmlEY1NVYTRteHNCbHQxOWpUWWVPWmhSYS1PVzBVdTcyRzFPb0w4a1VmLWFs?oc=5) (FreeJobAlert.Com, 30 Dec)
 
 ## Other banks
 

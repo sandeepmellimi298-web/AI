@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "finished": "2026-12-30T02:37:58+00:00",
+  "finished": "2026-12-30T09:45:39+00:00",
   "python": "3.14.4",
-  "system": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
+  "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
   "window_hours": 36.0,
   "total_items": 4,
   "groups": {
@@ -15,7 +15,7 @@
       "source": "News search 1",
       "query": "bank recruitment 2026 notification apply online when:2d",
       "ok": true,
-      "fetched": 77,
+      "fetched": 72,
       "kept": 2
     },
     {
@@ -29,14 +29,14 @@
       "source": "News search 3",
       "query": "(SBI OR IBPS OR RBI OR NABARD OR SIDBI) recruitment notification when:2d",
       "ok": true,
-      "fetched": 46,
+      "fetched": 42,
       "kept": 0
     },
     {
       "source": "News search 4",
       "query": "(\"Bank of Baroda\" OR \"Punjab National Bank\" OR \"Canara Bank\" OR \"Union Bank of India\" OR \"Indian Bank\" OR \"Bank of India\") recruitment when:2d",
       "ok": true,
-      "fetched": 31,
+      "fetched": 41,
       "kept": 2
     },
     {
@@ -50,14 +50,14 @@
       "source": "News search 6",
       "query": "(\"HDFC Bank\" OR \"ICICI Bank\" OR \"Axis Bank\" OR \"Kotak Mahindra Bank\" OR \"IndusInd Bank\" OR \"IDFC FIRST Bank\" OR \"Yes Bank\") (recruitment OR hiring OR hire) when:2d",
       "ok": true,
-      "fetched": 5,
+      "fetched": 4,
       "kept": 0
     },
     {
       "source": "News search 7",
       "query": "(\"Federal Bank\" OR \"South Indian Bank\" OR \"Karur Vysya Bank\" OR \"Karnataka Bank\" OR \"City Union Bank\" OR \"J&K Bank\" OR \"IDBI Bank\" OR \"Bandhan Bank\" OR \"RBL Bank\") recruitment when:2d",
       "ok": true,
-      "fetched": 22,
+      "fetched": 16,
       "kept": 0
     },
     {
@@ -84,6 +84,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 15.7
+    "seconds": 20.4
   }
 }
