@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "finished": "2026-12-31T02:23:42+00:00",
+  "finished": "2026-12-31T09:37:24+00:00",
   "python": "3.14.4",
   "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
   "window_hours": 36.0,
@@ -17,17 +17,17 @@
       "source": "Hacker News",
       "ok": true,
       "optional": false,
-      "fetched": 19,
-      "kept": 3,
-      "seconds": 1.5
+      "fetched": 12,
+      "kept": 4,
+      "seconds": 3.5
     },
     {
       "source": "GitHub",
       "ok": true,
       "optional": false,
-      "fetched": 62,
+      "fetched": 61,
       "kept": 2,
-      "seconds": 13.2
+      "seconds": 13.7
     },
     {
       "source": "OpenAI",
@@ -90,7 +90,7 @@
       "ok": true,
       "optional": false,
       "fetched": 30,
-      "kept": 2,
+      "kept": 1,
       "seconds": 0.1
     },
     {
@@ -107,15 +107,15 @@
       "optional": false,
       "fetched": 47,
       "kept": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "source": "News: Logic Apps and AI",
       "ok": true,
       "optional": true,
-      "fetched": 1,
+      "fetched": 0,
       "kept": 0,
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "source": "News: SAP Integration Suite and AI",
@@ -129,7 +129,7 @@
       "source": "News: TIBCO, MuleSoft and AI",
       "ok": true,
       "optional": true,
-      "fetched": 4,
+      "fetched": 5,
       "kept": 1,
       "seconds": 0.2
     }
@@ -154,6 +154,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 14.4
+    "seconds": 19.2
   }
 }
