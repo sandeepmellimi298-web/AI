@@ -1,6 +1,6 @@
 {
   "program": "Gold Rate Alert 1.1",
-  "finished": "2027-01-01T10:27:15+00:00",
+  "finished": "2027-01-01T18:12:44+00:00",
   "sources": [
     {
       "source": "official rates",
@@ -20,13 +20,13 @@
     }
   ],
   "total_items": 1,
-  "title": "Gold 22K: \u20b911,292 for 1 gram, no new rate (Fri 1 Jan, 4 PM)",
+  "title": "Gold 22K: \u20b911,292 for 1 gram, no new rate (Fri 1 Jan, 11:42 PM)",
   "latest_rate": "2026-12-31 PM",
   "new_rate": false,
   "rates_saved": 62,
   "price_1_gram": 11292,
   "estimate": {
-    "made": "2027-01-01T15:57:15+05:30",
+    "made": "2027-01-01T23:42:44+05:30",
     "value": 113708,
     "low": 111949,
     "high": 115467,
@@ -34,18 +34,18 @@
     "spread_percent": 1.55,
     "spot_then": 3552.75,
     "spot_now": 3577.63,
-    "target": "2027-01-01 PM",
+    "target": "2027-01-04 AM",
     "actual": null
   },
   "forecast": {
-    "made": "2027-01-01T15:57:15+05:30",
+    "made": "2027-01-01T23:42:44+05:30",
     "target": "2027-01-08",
-    "trading_days": 5.01,
+    "trading_days": 4.69,
     "middle": 113708,
-    "low": 108358,
-    "high": 119322,
+    "low": 108530,
+    "high": 119133,
     "official": 112917,
-    "chance_lower": 0.426,
+    "chance_lower": 0.424,
     "level": 0.8,
     "move_now": 1.62,
     "move_normal": 1.03,
