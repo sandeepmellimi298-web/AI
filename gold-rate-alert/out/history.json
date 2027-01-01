@@ -382,12 +382,12 @@
    "actual": null,
    "high": 115467,
    "low": 111949,
-   "made": "2027-01-01T08:57:26+05:30",
+   "made": "2027-01-01T15:57:15+05:30",
    "move_percent": 0.7,
    "spot_now": 3577.63,
    "spot_then": 3552.75,
    "spread_percent": 1.55,
-   "target": "2027-01-01 AM",
+   "target": "2027-01-01 PM",
    "value": 113708
   }
  },
