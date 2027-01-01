@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "finished": "2027-01-01T02:23:53+00:00",
+  "finished": "2027-01-01T09:56:20+00:00",
   "python": "3.14.4",
   "system": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
   "window_hours": 36.0,
-  "total_items": 6,
+  "total_items": 8,
   "sections": {
     "releases": 0,
-    "tools": 0,
+    "tools": 1,
     "community": 5,
     "code": 0,
-    "integration": 1
+    "integration": 2
   },
   "sources": [
     {
@@ -19,15 +19,15 @@
       "optional": false,
       "fetched": 23,
       "kept": 3,
-      "seconds": 0.5
+      "seconds": 0.7
     },
     {
       "source": "GitHub",
       "ok": true,
       "optional": false,
-      "fetched": 61,
-      "kept": 0,
-      "seconds": 12.6
+      "fetched": 62,
+      "kept": 1,
+      "seconds": 13.4
     },
     {
       "source": "OpenAI",
@@ -43,7 +43,7 @@
       "optional": false,
       "fetched": 20,
       "kept": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "source": "Google DeepMind",
@@ -51,7 +51,7 @@
       "optional": false,
       "fetched": 100,
       "kept": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "source": "Microsoft AI news",
@@ -67,7 +67,7 @@
       "optional": false,
       "fetched": 101,
       "kept": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "source": "Hugging Face",
@@ -83,7 +83,7 @@
       "optional": true,
       "fetched": 301,
       "kept": 0,
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "source": "Simon Willison",
@@ -99,7 +99,7 @@
       "optional": false,
       "fetched": 20,
       "kept": 0,
-      "seconds": 0.8
+      "seconds": 0.1
     },
     {
       "source": "Azure updates",
@@ -107,7 +107,7 @@
       "optional": false,
       "fetched": 47,
       "kept": 0,
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "source": "News: Logic Apps and AI",
@@ -115,21 +115,21 @@
       "optional": true,
       "fetched": 0,
       "kept": 0,
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "source": "News: SAP Integration Suite and AI",
       "ok": true,
       "optional": true,
-      "fetched": 0,
-      "kept": 0,
+      "fetched": 1,
+      "kept": 1,
       "seconds": 0.2
     },
     {
       "source": "News: TIBCO, MuleSoft and AI",
       "ok": true,
       "optional": true,
-      "fetched": 5,
+      "fetched": 4,
       "kept": 1,
       "seconds": 0.2
     }
@@ -143,9 +143,9 @@
     "ok": true,
     "model": "phi4-mini",
     "ollama": "0.40.16",
-    "items": 6,
-    "picks": 3,
-    "sentences": 3,
+    "items": 8,
+    "picks": 5,
+    "sentences": 5,
     "by_meaning": true,
     "files": [
       "digest-2027-01-01.html",
@@ -154,6 +154,6 @@
       "latest.md"
     ],
     "notes": [],
-    "seconds": 10.7
+    "seconds": 19.9
   }
 }
